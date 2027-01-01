@@ -35,11 +35,9 @@
     <h1>AdCP — Ad Context Protocol</h1>
     <p class="lead">A deep dive into the Ad Context Protocol: what it standardizes, who
     governs it, and which capabilities are real today.</p>
-    <p class="page-meta">Updated <time datetime="2026-11-15">15 November 2026</time> · the AdCP
-    release-line, membership, agent-registry and roadmap claims were re-checked on that date; the tax-status
-    and deployment claims on <time datetime="2026-11-01">1 November 2026</time>; the remaining claims were last re-checked on
-    <time datetime="2026-09-02">2 September 2026</time>, and each claim carries its own verification
-    date in its source line</p>
+    <p class="page-meta">Updated <time datetime="2027-01-01">1 January 2027</time> · most claims on
+    this page were re-checked on that date; a few whose sources could not be reached keep their
+    earlier dates, and each claim carries its own verification date in its source line</p>
     <p class="source">Primary source: <a href="https://adcontextprotocol.org" rel="noopener">adcontextprotocol.org</a></p>
     <p class="source">Claims are badged by evidence strength; unbadged statements are verified against their cited source.</p>
     <ul class="badge-legend">
@@ -56,7 +54,7 @@
     buying, creative management, audience and signal activation, and serve-time decisioning.
     The specification defines two layers — planning-time negotiation between buyer and seller
     agents, and impression-time decisioning.</p>
-    <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp" rel="noopener">AdCP GitHub repository</a> · last verified 2026-09-02</p>
+    <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp" rel="noopener">AdCP GitHub repository</a> · last verified 2027-01-01</p>
     <p>AdCP launched on October 15, 2025 with six
     founding members — Yahoo, PubMatic, Scope3, Optable, Swivel, and Triton Digital — and the
     initial public release was labeled v2.0.0, built on Anthropic's Model Context Protocol (MCP).
@@ -65,12 +63,15 @@
     covered Media Buy, Curation, and Audience Activation (Signals) as three named modules — appear
     in neither reachable launch source. The Samba TV release that carried them returned HTTP 404 on
     September 2, 2026, so they are marked as resting on a source that can no longer be read.</p>
-    <p class="source">Source: <a href="https://ppc.land/ad-context-protocol-adcp-launches-for-advertising-automation/" rel="noopener">PPC Land</a>, corroborated by <a href="https://tritondigital.com/news-item/October-15-2025/yahoo-pubmatic-and-others-launch-new-standardfor-agentic-advertising" rel="noopener">Triton Digital</a>; the withdrawn <a href="https://www.samba.tv/press-releases/industry-coalition-launches-ad-context-protocol-adcp-open-standard-for-agentic-advertising-infrastructure" rel="noopener">Samba TV release</a> now returns HTTP 404 · last verified 2026-09-02</p>
-    <p>The protocol positions itself as "parallel to
-    OpenRTB, not a replacement": rather than extending real-time bidding, it defines a
-    purpose-built task language (discover products, create media buy, generate creative,
-    activate audience) carried over MCP or Google's Agent2Agent (A2A) transports.</p>
-    <p class="source">Source: <a href="https://dev.to/aleksuix/aamp-vs-adcp-the-two-standards-stacks-racing-to-define-agentic-advertising-3ogn" rel="noopener">dev.to analysis</a>; <a href="https://star.global/posts/agentic-advertising-standards-adcp-and-aamp/" rel="noopener">Star Global</a> · last verified 2026-09-02</p>
+    <p class="source">Source: <a href="https://ppc.land/ad-context-protocol-adcp-launches-for-advertising-automation/" rel="noopener">PPC Land</a>, corroborated by <a href="https://tritondigital.com/news-item/October-15-2025/yahoo-pubmatic-and-others-launch-new-standardfor-agentic-advertising" rel="noopener">Triton Digital</a>; the withdrawn <a href="https://www.samba.tv/press-releases/industry-coalition-launches-ad-context-protocol-adcp-open-standard-for-agentic-advertising-infrastructure" rel="noopener">Samba TV release</a> now returns HTTP 404 · last verified 2027-01-01</p>
+    <p>AdCP's repository names MCP and Google's Agent2Agent (A2A) as the transports for its
+    planning-time tasks (discover products, create media buy, generate creative, activate
+    audience). <span class="badge reported">reported</span> That AdCP is "parallel to OpenRTB, not
+    a replacement" — a purpose-built task language rather than an extension of real-time bidding —
+    is third-party framing: Star Global says AdCP does for the agentic era what OpenRTB did for
+    real-time bidding, and a dev.to analysis says it defines new MCP-native tasks. No AdCP primary
+    source stating that positioning was checked.</p>
+    <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp" rel="noopener">AdCP GitHub repository</a> (the transports); <a href="https://dev.to/aleksuix/aamp-vs-adcp-the-two-standards-stacks-racing-to-define-agentic-advertising-3ogn" rel="noopener">dev.to analysis</a>; <a href="https://star.global/posts/agentic-advertising-standards-adcp-and-aamp/" rel="noopener">Star Global</a> · last verified 2027-01-01</p>
     <h3>Governance and licensing</h3>
     <p>AdCP is governed by AgenticAdvertising.org
     (also called the Agentic Advertising Organization, "AAO"), a Delaware-incorporated nonprofit
@@ -85,13 +86,14 @@
     transitional board that is intended to qualify under Section 501(c)(6), with its filing status
     "being confirmed." The two sources no longer clearly contradict each other, and no independent
     IRS record has been located.</p>
-    <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp" rel="noopener">AdCP GitHub repository</a>; <a href="https://agenticadvertising.org/about" rel="noopener">AgenticAdvertising.org — About</a> · the tax status last verified 2026-11-01, the rest of the paragraph 2026-09-02</p>
-    <p>The organization's bylaws provide for a 40-director elected board drawn from those same four
-    member categories; the interim advisors it names are Randall Rothenberg, former CEO of the
-    Interactive Advertising Bureau, and Matthew Egol, formerly of Booz &amp; Company. Membership is
+    <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp" rel="noopener">AdCP GitHub repository</a>; <a href="https://agenticadvertising.org/about" rel="noopener">AgenticAdvertising.org — About</a> · last verified 2027-01-01</p>
+    <p>The organization's bylaws allow an elected board of 5 to 41 directors; its About page
+    lists Randall Rothenberg, former CEO of the Interactive Advertising Bureau, and Matthew Egol,
+    formerly of Booz &amp; Company, as strategic advisors. (This site previously gave a 40-director
+    board and called the two interim advisors.) Membership is
     paid and tiered, from an Explorer tier at $50 per year to a Leader tier at $50,000 per year,
     with voting rights attached to contributor seats rather than to the lowest tier.</p>
-    <p class="source">Source: <a href="https://agenticadvertising.org/about" rel="noopener">AgenticAdvertising.org — About</a>; <a href="https://agenticadvertising.org/membership" rel="noopener">AgenticAdvertising.org — Membership</a> · last verified 2026-09-02</p>
+    <p class="source">Source: <a href="https://agenticadvertising.org/about" rel="noopener">AgenticAdvertising.org — About</a>; <a href="https://agenticadvertising.org/membership" rel="noopener">AgenticAdvertising.org — Membership</a> · last verified 2027-01-01</p>
 
     <h2>Capabilities</h2>
     <p>The current specification spans seven
@@ -99,8 +101,9 @@
     Sponsored Intelligence — plus the Trusted Match Protocol, which covers Context Match and
     Identity Match, for serve-time execution across web, mobile, connected TV (CTV), AI assistants,
     and retail. The documentation marks Sponsored Intelligence, which covers brand sessions inside
-    AI assistants, as experimental.</p>
-    <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp" rel="noopener">AdCP GitHub repository</a>; <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP documentation</a> · last verified 2026-09-02</p>
+    AI assistants, as experimental, along with the Trusted Match Protocol; the repository also lists
+    Curation as coming soon.</p>
+    <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp" rel="noopener">AdCP GitHub repository</a>; <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP documentation</a> · last verified 2027-01-01</p>
     <p>The 3.0 line reached general availability: the
     specification documentation states that "v2 is unsupported as of 3.0 GA and fully deprecated on
     August 1, 2026 (UTC)." No GA date for 3.0 itself is published, so the milestone is documented
@@ -108,27 +111,34 @@
     (a brand.json standard and a community brand registry), creative workflow
     upgrades, governance, collections and installments, and 20 media channels including broadcast
     television — up from nine channels in v2.</p>
-    <p class="source">Source: <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP documentation — what's new in 3.0</a> · last verified 2026-09-02</p>
+    <p class="source">Source: <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP documentation — what's new in 3.0</a> · last verified 2027-01-01</p>
     <p>Every 3.1 change is additive over 3.0: new
     fields are optional and no required field was removed, so a 3.0-conformant client keeps
     working. Version 3.1 was the current stable minor version until 3.2 reached a stable release on
-    October 1, 2026 (below); the v3.1.x line still takes tags — the latest is v3.1.33, published
-    November 9, 2026, after v3.1.32 of November 5, v3.1.31 of October 30 and v3.1.24 of September 23. A parallel
-    v3.0.x maintenance line still receives releases (v3.0.22 on July 24, the same day as v3.1.5;
-    v3.0.25 on August 19; v3.0.26 on August 21, the same day as v3.1.19), and its latest tag is
-    still v3.0.28 of October 7, 2026. Release v3.1.3 was
-    withdrawn: the project states
-    it "added a stable protocol schema field in a patch release, violating the 3.1.x release
-    contract," and directs implementers to 3.1.2 as the stable 3.1 target, which is the version the
-    documentation pins.</p>
-    <p class="source">Source: <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-3-1" rel="noopener">AdCP documentation — what's new in 3.1</a>; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a>; <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a> · the release lines last verified 2026-11-15, the additive contract and the v3.1.3 withdrawal 2026-09-02</p>
-    <p>Version 3.2 is AdCP's latest stable minor version. It reached a stable release as v3.2.1 on
-    October 1, 2026, and the latest tag on the line is v3.2.11, published November 13, 2026,
-    after v3.2.5 (October 16), v3.2.6 (October 23), v3.2.7 (October 24), v3.2.8 (October 28),
-    v3.2.9 (November 9) and v3.2.10 (November 10); what v3.2.2 to v3.2.11 change was not read for
-    this page. A 3.3 pre-release line
-    opened with v3.3.0-beta.0 on October 22 and reached v3.3.0-beta.6 on November 13, 2026; its
-    first notes say to use it in development and staging, not production. Its betas add
+    October 1, 2026 (below); the v3.1.x line still takes tags — the latest is v3.1.35, published
+    December 21, 2026, after v3.1.33 of November 9 and v3.1.24 of September 23. A parallel
+    v3.0.x maintenance line received releases through the autumn (v3.0.22 on July 24, the same day
+    as v3.1.5; v3.0.25 on August 19; v3.0.26 on August 21, the same day as v3.1.19), and its latest
+    tag is still v3.0.28 of October 7, 2026. <span class="badge reported">reported</span> On
+    September 2, 2026 this site recorded release v3.1.3 as withdrawn for adding "a stable protocol
+    schema field in a patch release, violating the 3.1.x release contract," with 3.1.2 pinned as
+    the stable 3.1 target. On January 1, 2027 neither the what's-new page nor the release pages
+    read showed the withdrawal or the pin, and the 3.1 line has since moved to v3.1.35.</p>
+    <p class="source">Source: <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-3-1" rel="noopener">AdCP documentation — what's new in 3.1</a>; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a>; <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a> · last verified 2027-01-01</p>
+    <p>Version 3.3 is AdCP's latest stable minor version: the releases page marks v3.3.7 of
+    December 20, 2026 as Latest, after v3.3.5 (December 16) and v3.3.6 (December 19).
+    <span class="badge reported">reported</span> PPC Land dates 3.3's stable release to December 3,
+    2026, as artifact 3.3.0, and calls it the last planned 3.x minor version; the changelog was not
+    read for this page. <span class="badge announced">announced</span> A 4.0 pre-release line opened
+    with v4.0.0-beta.0 on December 13 and reached v4.0.0-beta.1 on December 26, 2026; its contents
+    were not read.</p>
+    <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a>; <a href="https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/" rel="noopener">PPC Land</a> (December 5, 2026) · last verified 2027-01-01</p>
+    <p>Version 3.2, the previous stable minor version, continues as a maintenance line. It reached
+    a stable release as v3.2.1 on October 1, 2026, and the latest tag on the line is v3.2.14,
+    published December 20, 2026, after v3.2.11 (November 13) and v3.2.13 (December 19); what
+    v3.2.2 onward change was not read for this page. The 3.3 line opened as a pre-release with
+    v3.3.0-beta.0 on October 22 and ran to v3.3.0-beta.6 on November 13, 2026; its first notes said
+    to use it in development and staging, not production. Its betas add
     <code>request_account</code>, measurement provenance, seller offers, live creative updates and
     match-key schemas, each marked experimental, plus audience-evidence targets, reporting
     subscriptions and creative provenance support, and they move the <code>sales-fixed-rate</code>
@@ -163,7 +173,7 @@
     eighth negotiation surface —
     the changes extend the seven above. The list was read from the rendered changelog rather than
     diffed against the schema files.</p>
-    <p class="source">Source: <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a>; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a> · release tags and dates last verified 2026-11-15; the 3.3 beta changelog contents 2026-11-09; the itemized 3.2 changelog contents were last read 2026-10-01</p>
+    <p class="source">Source: <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a>; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a> · release tags and dates last verified 2027-01-01; the 3.3 beta changelog contents 2026-11-09; the itemized 3.2 changelog contents were last read 2026-10-01</p>
     <p><span class="badge speculative">speculative</span> This page previously reported that
     secondary sources listed curation, creative generation, and performance attribution as AdCP
     roadmap items still to come. That list is no longer traceable: re-checked on September 2, 2026,
@@ -172,33 +182,33 @@
     performance-buy flow as shipped features rather than planned ones. No roadmap published by
     AgenticAdvertising.org has been located, so the site carries no AdCP roadmap and the earlier
     framing is recorded here only as something that could not be re-sourced. Re-checked on
-    November 15, 2026, The Current uses the word roadmap only for IAB Tech Lab's own roadmap and
+    January 1, 2027, The Current uses the word roadmap only for IAB Tech Lab's own roadmap and
     still lists no AdCP item.</p>
-    <p class="source">Source: <a href="https://adgentek.ai/glossary/ad-context-protocol/" rel="noopener">Adgentek glossary</a>; <a href="https://www.thecurrent.com/data-privacy-iab-tech-lab-ai-agentic-roadmap-adcp" rel="noopener">The Current</a>; <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-3-1" rel="noopener">AdCP documentation</a> · last verified 2026-11-15</p>
+    <p class="source">Source: <a href="https://adgentek.ai/glossary/ad-context-protocol/" rel="noopener">Adgentek glossary</a>; <a href="https://www.thecurrent.com/data-privacy-iab-tech-lab-ai-agentic-roadmap-adcp" rel="noopener">The Current</a>; <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-3-1" rel="noopener">AdCP documentation</a> · last verified 2027-01-01</p>
 
     <h2>Adoption &amp; ecosystem</h2>
     <p>A first-party membership figure is now
-    published: AgenticAdvertising.org's and adcontextprotocol.org's homepages both state that 162+
-    companies have joined as of November 15, 2026, up from 159+ on November 9, 157+ on November 1, 148+ on October 1,
+    published: AgenticAdvertising.org's and adcontextprotocol.org's homepages both state that 173+
+    companies have joined as of January 1, 2027, up from 162+ on November 15, 159+ on November 9, 157+ on November 1, 148+ on October 1,
     142+ on September 15 and 132+ on September 2, 2026. That is
     above the 113+ the most recent secondary count gives, so this site carries the organization's
     own figure rather than the secondary one. Two caveats attach to it: the
     organization does not date the figure, and its About, Membership, and member-directory pages
-    state no aggregate count and list no membership at that size, so 162+ cannot be reconciled
+    state no aggregate count and list no membership at that size, so 173+ cannot be reconciled
     against a name-by-name list. Members named across sources include Yahoo, PubMatic, Scope3,
     Samba TV, The Weather Company, Magnite, MiQ, LG Ad Solutions, Butler/Till, Raptive, Kargo,
     Wunderkind, Sightly, and Affinity; Magnite and Affinity were not seen in the homepage list on
     November 9 and rest on their earlier sources.</p>
-    <p class="source">Source: <a href="https://adcontextprotocol.org" rel="noopener">adcontextprotocol.org</a>; <a href="https://agenticadvertising.org" rel="noopener">AgenticAdvertising.org</a>; <a href="https://agenticadvertising.org/about" rel="noopener">About</a>; <a href="https://agenticadvertising.org/members" rel="noopener">member directory</a>; <a href="https://adgentek.ai/blog/agentic-advertising-statistics/" rel="noopener">Adgentek statistics</a> (the secondary range); <a href="https://www.samba.tv/press-releases/industry-coalition-launches-ad-context-protocol-adcp-open-standard-for-agentic-advertising-infrastructure" rel="noopener">Samba TV</a>; <a href="https://ppc.land/affinity-joins-adcp-to-put-oem-and-browser-inventory-into-agentic-ad-standards/" rel="noopener">PPC Land (Affinity)</a> · both homepage figures last verified 2026-11-15; the homepage member list 2026-11-09; the member-directory lists 2026-10-01</p>
+    <p class="source">Source: <a href="https://adcontextprotocol.org" rel="noopener">adcontextprotocol.org</a>; <a href="https://agenticadvertising.org" rel="noopener">AgenticAdvertising.org</a>; <a href="https://agenticadvertising.org/about" rel="noopener">About</a>; <a href="https://agenticadvertising.org/members" rel="noopener">member directory</a>; <a href="https://adgentek.ai/blog/agentic-advertising-statistics/" rel="noopener">Adgentek statistics</a> (the secondary range); <a href="https://www.samba.tv/press-releases/industry-coalition-launches-ad-context-protocol-adcp-open-standard-for-agentic-advertising-infrastructure" rel="noopener">Samba TV</a>; <a href="https://ppc.land/affinity-joins-adcp-to-put-oem-and-browser-inventory-into-agentic-ad-standards/" rel="noopener">PPC Land (Affinity)</a> · both homepage figures last verified 2027-01-01; the homepage member list 2026-11-09; the member-directory lists 2026-10-01</p>
     <p>The organization also runs a public agent
     registry listing sales, creative, and signals agents that implement AdCP, filterable by agent
-    type, status, and compliance. Its public API returned 36 registered agents on November 15, 2026 —
-    29 sales agents, four signals agents, one creative agent, one buying agent, and one
-    uncategorized — up from 35 on November 9 and 33 on November 1, after declines from 35 on
-    September 15 to 34 on October 1 and 33; the sales count went from 29 to 28, 27, 28 and back
-    to 29. The single buying agent is the same count a
+    type, status, and compliance. Its public API returned 36 registered agents on January 1, 2027 —
+    28 sales agents, four signals agents, two creative agents, one brand agent and one buying
+    agent — the same total as on November 15, 2026, when the mix was 29 sales, four signals, one
+    creative, one buying and one uncategorized. The total had risen from 33 on November 1 and 35 on
+    November 9, after declines from 35 on September 15 to 34 on October 1 and 33. The single buying agent is the same count a
     July 31, 2026 third-party snapshot recorded, so the registry remains overwhelmingly sell-side.</p>
-    <p class="source">Source: <a href="https://agenticadvertising.org/registry/" rel="noopener">AgenticAdvertising.org — agent registry</a>; <a href="https://adcontextprotocol.org/api/registry/agents" rel="noopener">AdCP registry API</a>; <a href="https://nofluffadvisory.com/writing/adcp-vs-aamp/" rel="noopener">No Fluff Advisory</a> (the July 31 snapshot) · last verified 2026-11-15</p>
+    <p class="source">Source: <a href="https://agenticadvertising.org/registry/" rel="noopener">AgenticAdvertising.org — agent registry</a>; <a href="https://adcontextprotocol.org/api/registry/agents" rel="noopener">AdCP registry API</a>; <a href="https://nofluffadvisory.com/writing/adcp-vs-aamp/" rel="noopener">No Fluff Advisory</a> (the July 31 snapshot) · last verified 2027-01-01</p>
     <h3>Deployments</h3>
     <p><span class="badge reported">reported</span> The first agent-to-agent media buy: a Scope3
     buyer agent and a Swivel seller agent transacted LG Ads programmatic inventory, with two humans
@@ -209,16 +219,19 @@
     date is also given inconsistently: MediaPost reports the buy as executed on October 15, 2025 and
     shown publicly on October 16, while adcontextprotocol.org dates the execution itself to
     October 16.</p>
-    <p class="source">Source: <a href="https://www.mediapost.com/publications/article/409937/the-first-agentic-media-buy-more-to-come.html" rel="noopener">MediaPost</a> (HTTP 403 on 2026-11-01; read 2026-10-01); <a href="https://adcontextprotocol.org" rel="noopener">adcontextprotocol.org</a> · last verified 2026-11-01</p>
-    <p>The first cross-platform agentic media buys — an MCP-based deployment, attributed to AdCP
+    <p class="source">Source: <a href="https://www.mediapost.com/publications/article/409937/the-first-agentic-media-buy-more-to-come.html" rel="noopener">MediaPost</a> (HTTP 403 on 2026-11-01 and 2027-01-01; read 2026-10-01); <a href="https://adcontextprotocol.org" rel="noopener">adcontextprotocol.org</a> · last verified 2027-01-01</p>
+    <p><span class="badge reported">reported</span> The first cross-platform agentic media buys — an MCP-based deployment, attributed to AdCP
     only by secondary coverage — were announced on January 6, 2026 by NBCUniversal, agency RPA,
-    FreeWheel, and Newton Research:
+    FreeWheel, and Newton Research. The NBCUniversal release could not be re-read on January 1,
+    2027 — its address now redirects to a homepage without the item — and secondary coverage
+    confirms a January 2026 cross-platform buy over MCP by the four companies but not the exact
+    date or the playoff inventory. As the release was read on September 2, 2026:
     buy-side agents negotiated with sell-side agents over MCP across linear and digital, including
     live football playoff inventory for a brand's first-quarter 2026 investment — which NBCUniversal
     calls the first time AI agents automated live sports inventory on linear television.
-    <span class="badge reported">reported</span> That FreeWheel built specifically an Ad Context
+    That FreeWheel built specifically an Ad Context
     Protocol server for the effort is a secondary-source attribution: the NBCUniversal announcement
-    names only MCP.</p>
+    named only MCP.</p>
     <p class="source">Source: <a href="https://together.nbcuni.com/insights/news/nbcuniversal-rpa-freewheel-and-newton-research-introduce-agentic-ai-buying-across-linear-and-digital-for-premium-video/" rel="noopener">NBCUniversal</a>; <a href="https://adgentek.ai/blog/agentic-advertising-statistics/" rel="noopener">Adgentek statistics</a> (the AdCP-server attribution) · the FreeWheel attribution last verified 2026-11-01, the rest of the paragraph 2026-09-02</p>
     <p>Four further AdCP deployments are documented,
     so membership is no longer the only evidence of use. PubMatic and agency Butler/Till ran an
@@ -230,9 +243,10 @@
     integrated into PubMatic AgenticOS in March 2026, positioned as an early live example of AdCP
     across production programmatic infrastructure. DanAds and Sigma Software launched a Sales Agent
     for Publishers built natively on AdCP on June 25, 2026, with theScore and RTL AdAlliance as launch
-    customers. And the Prebid Sales Agent — the sell-side reference implementation — states that it
-    is built on AdCP and offers production deployment guidance.</p>
-    <p class="source">Source: <a href="https://pubmatic.com/news/pubmatic-and-butler-till-launch-adcp-enabled-agentic-ai-campaign-across-ctv/" rel="noopener">PubMatic</a> (HTTP 403 on 2026-10-01 and 2026-11-01), <a href="https://www.advanced-television.com/2025/12/15/pubmatic-butler-till-launch-adcp-enabled-agentic-ai-campaign-across-ctv/" rel="noopener">Advanced Television</a> (reprint); <a href="https://ppc.land/optables-audience-agent-plugs-into-pubmatic-agenticos-for-privacy-safe-ad-buying/" rel="noopener">PPC Land</a>, <a href="https://www.optable.co/newsroom/optable-and-pubmatic-partner" rel="noopener">Optable</a>; <a href="https://www.exchangewire.com/blog/2026/06/25/danads-sigma-software-bring-trusted-agentic-ai-to-advertising-with-the-launch-of-sales-agent-for-publishers/" rel="noopener">ExchangeWire</a> (dates the DanAds launch June 25, correcting the June 24 this site gave earlier); <a href="https://docs.prebid.org/agents/salesagent.html" rel="noopener">Prebid Sales Agent documentation</a> · the Clubtails, Optable and DanAds claims last verified 2026-11-01; the Prebid Sales Agent 2026-09-02</p>
+    customers. And the Prebid Sales Agent, a sell-side agent from the Prebid community, states that
+    it is built on AdCP and offers production deployment guidance; neither Prebid page calls it
+    AdCP's reference implementation, a label this site used for it until January 2027.</p>
+    <p class="source">Source: <a href="https://pubmatic.com/news/pubmatic-and-butler-till-launch-adcp-enabled-agentic-ai-campaign-across-ctv/" rel="noopener">PubMatic</a> (HTTP 403 on 2026-10-01 and 2026-11-01), <a href="https://www.advanced-television.com/2025/12/15/pubmatic-butler-till-launch-adcp-enabled-agentic-ai-campaign-across-ctv/" rel="noopener">Advanced Television</a> (reprint); <a href="https://ppc.land/optables-audience-agent-plugs-into-pubmatic-agenticos-for-privacy-safe-ad-buying/" rel="noopener">PPC Land</a>, <a href="https://www.optable.co/newsroom/optable-and-pubmatic-partner" rel="noopener">Optable</a>; <a href="https://www.exchangewire.com/blog/2026/06/25/danads-sigma-software-bring-trusted-agentic-ai-to-advertising-with-the-launch-of-sales-agent-for-publishers/" rel="noopener">ExchangeWire</a> (dates the DanAds launch June 25, correcting the June 24 this site gave earlier); <a href="https://docs.prebid.org/agents/salesagent.html" rel="noopener">Prebid Sales Agent documentation</a> · the Optable, DanAds and Prebid Sales Agent claims last verified 2027-01-01; the Clubtails claim 2026-11-01 (PubMatic and the reprint returned HTTP 403 on 2027-01-01)</p>
 
     <h2>Timeline of developments</h2>
     <!-- [html-validate-disable-block no-redundant-role -- below 40rem the CSS stacks this table into cards, which strips a table's implicit semantics; the explicit roles restore them for assistive technology] -->
@@ -259,8 +273,8 @@
           </tr>
           <tr role="row">
             <th role="rowheader" scope="row">2026-01-06</th>
-            <td role="cell" data-label="Development">NBCUniversal, RPA, FreeWheel, and Newton Research announce the first cross-platform agentic media buys, including live football playoff linear inventory, negotiated agent-to-agent over MCP. The announcement names MCP, not AdCP; the AdCP-server attribution is secondary.</td>
-            <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
+            <td role="cell" data-label="Development">NBCUniversal, RPA, FreeWheel, and Newton Research announce the first cross-platform agentic media buys, including live football playoff linear inventory, negotiated agent-to-agent over MCP. The announcement named MCP, not AdCP; the AdCP-server attribution is secondary, and the release could not be re-read on 2027-01-01.</td>
+            <td role="cell" data-label="Status"><span class="badge reported">reported</span></td>
           </tr>
           <tr role="row">
             <th role="rowheader" scope="row">2026-03-12</th>
@@ -278,8 +292,8 @@
             <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
           </tr>
           <tr role="row">
-            <th role="rowheader" scope="row">2026-07 to 11</th>
-            <td role="cell" data-label="Development">Active v3.1.x cadence (weekly-plus), reaching v3.1.24 on September 23, v3.1.31 on October 30 and v3.1.33 on November 9. A v3.0.x maintenance line runs alongside it, through v3.0.28 of October 7; v3.1.3 was withdrawn for adding a schema field in a patch release.</td>
+            <th role="rowheader" scope="row">2026-07 to 12</th>
+            <td role="cell" data-label="Development">Active v3.1.x cadence, reaching v3.1.24 on September 23, v3.1.33 on November 9 and v3.1.35 on December 21. A v3.0.x maintenance line runs alongside it, through v3.0.28 of October 7. The v3.1.3 withdrawal recorded in September was not visible in the sources on 2027-01-01.</td>
             <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
           </tr>
           <tr role="row">
@@ -298,14 +312,24 @@
             <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
           </tr>
           <tr role="row">
-            <th role="rowheader" scope="row">2026-10-16 to 11-13</th>
-            <td role="cell" data-label="Development">The 3.2 line continues through stable tags v3.2.2 to v3.2.11, including v3.2.5 to v3.2.11 in this window; v3.2.11 of November 13 is the latest. Their contents were not read for this page.</td>
+            <th role="rowheader" scope="row">2026-10-16 to 12-20</th>
+            <td role="cell" data-label="Development">The 3.2 line continues through stable tags v3.2.2 to v3.2.14, the latest of December 20. Their contents were not read for this page.</td>
             <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
           </tr>
           <tr role="row">
             <th role="rowheader" scope="row">2026-10-22 to 11-13</th>
             <td role="cell" data-label="Development">v3.3.0-beta.0 to beta.6 open a 3.3 pre-release line, published as pre-releases for development and staging rather than production; the betas add experimental account requests, seller offers, measurement provenance, live creative updates and match keys.</td>
             <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">2026-12</th>
+            <td role="cell" data-label="Development">3.3 becomes the stable line, at v3.3.7 of December 20; PPC Land dates 3.3.0 to December 3, a date not read from a primary source.</td>
+            <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">2026-12-13 to 12-26</th>
+            <td role="cell" data-label="Development">v4.0.0-beta.0 and beta.1 open a 4.0 pre-release line; contents not read.</td>
+            <td role="cell" data-label="Status"><span class="badge announced">announced</span></td>
           </tr>
           <tr role="row">
             <th role="rowheader" scope="row">Undated · no longer traceable</th>
@@ -315,7 +339,7 @@
         </tbody>
       </table>
     </div>
-    <p class="source">Sources: <a href="https://ppc.land/ad-context-protocol-adcp-launches-for-advertising-automation/" rel="noopener">PPC Land</a>; <a href="https://www.mediapost.com/publications/article/409937/the-first-agentic-media-buy-more-to-come.html" rel="noopener">MediaPost</a>; <a href="https://pubmatic.com/news/pubmatic-and-butler-till-launch-adcp-enabled-agentic-ai-campaign-across-ctv/" rel="noopener">PubMatic</a>; <a href="https://together.nbcuni.com/insights/news/nbcuniversal-rpa-freewheel-and-newton-research-introduce-agentic-ai-buying-across-linear-and-digital-for-premium-video/" rel="noopener">NBCUniversal</a>; <a href="https://ppc.land/optables-audience-agent-plugs-into-pubmatic-agenticos-for-privacy-safe-ad-buying/" rel="noopener">PPC Land (Optable)</a>; <a href="https://www.exchangewire.com/blog/2026/06/25/danads-sigma-software-bring-trusted-agentic-ai-to-advertising-with-the-launch-of-sales-agent-for-publishers/" rel="noopener">ExchangeWire</a>; <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP documentation</a>; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a>; <a href="https://github.com/adcontextprotocol/adcp/blob/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a> · the release-line, first-buy, Clubtails, Optable and DanAds rows last verified 2026-11-01, the roadmap row 2026-10-01, the rest 2026-09-02</p>
+    <p class="source">Sources: <a href="https://ppc.land/ad-context-protocol-adcp-launches-for-advertising-automation/" rel="noopener">PPC Land</a>; <a href="https://www.mediapost.com/publications/article/409937/the-first-agentic-media-buy-more-to-come.html" rel="noopener">MediaPost</a>; <a href="https://pubmatic.com/news/pubmatic-and-butler-till-launch-adcp-enabled-agentic-ai-campaign-across-ctv/" rel="noopener">PubMatic</a>; <a href="https://together.nbcuni.com/insights/news/nbcuniversal-rpa-freewheel-and-newton-research-introduce-agentic-ai-buying-across-linear-and-digital-for-premium-video/" rel="noopener">NBCUniversal</a>; <a href="https://ppc.land/optables-audience-agent-plugs-into-pubmatic-agenticos-for-privacy-safe-ad-buying/" rel="noopener">PPC Land (Optable)</a>; <a href="https://www.exchangewire.com/blog/2026/06/25/danads-sigma-software-bring-trusted-agentic-ai-to-advertising-with-the-launch-of-sales-agent-for-publishers/" rel="noopener">ExchangeWire</a>; <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP documentation</a>; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a>; <a href="https://github.com/adcontextprotocol/adcp/blob/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a> · the release-line, first-buy, NBCUniversal, Optable, DanAds, 3.0 GA, v2 deprecation and roadmap rows last verified 2027-01-01, the Clubtails row 2026-11-01, the launch row 2026-09-02</p>
   </main>
   <footer class="site-footer">
     <div class="inner">
