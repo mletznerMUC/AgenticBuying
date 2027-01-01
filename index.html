@@ -37,9 +37,9 @@
     on behalf of advertisers — in production, with real money. This site tracks that shift — with a focus on the two emerging
     protocol families, <a href="adcp.html">AdCP</a> and <a href="aamp.html">AAMP</a> — and
     keeps every claim sourced and dated.</p>
-    <p class="page-meta">Updated <time datetime="2026-11-15">15 November 2026</time> · the AdCP and
-    AAMP release-line claims were re-checked on that date and the newest development below
-    was added; the 2 September refresh re-checked every claim in the site's manifest against its
+    <p class="page-meta">Updated <time datetime="2027-01-01">1 January 2027</time> · the AdCP and
+    AAMP release-line claims were re-checked on that date and the three newest developments below
+    were added; the 2 September refresh re-checked every claim in the site's manifest against its
     sources; each entry carries the date it was last verified in its own source line</p>
     <p class="source">Claims are badged by evidence strength; unbadged statements are verified against their cited source.</p>
     <ul class="badge-legend">
@@ -52,6 +52,41 @@
 
     <h2>What changed</h2>
     <ol class="changelog">
+      <li>
+        <p class="changelog-date"><time datetime="2026-12-26">26 December 2026</time></p>
+        <p>AdCP's stable lines took further patches: v3.3.7 on 20 December, marked Latest on the
+        releases page, v3.2.14 on 20 December and v3.1.35 on 21 December.
+        <span class="badge announced">announced</span> A 4.0 pre-release line opened with
+        v4.0.0-beta.0 on 13 December and v4.0.0-beta.1 on 26 December 2026, published as a
+        pre-release; its contents were not read, and 4.0 is not a stable release.</p>
+        <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a> · last verified 2027-01-01</p>
+      </li>
+      <li>
+        <p class="changelog-date"><time datetime="2026-12-16">16 December 2026</time></p>
+        <p>IAB Tech Lab released OpenProposal 1.0, the proposal format at the center of AAMP 3.0,
+        revised from the comments on its September draft. The repository marks the core fields and
+        the out-of-home channel profile as normative and the other channel profiles as provisional,
+        so out-of-home is the one channel whose profile is final.
+        <span class="badge reported">reported</span> PPC Land reports 43 core fields, eight
+        mutability markers, agreement checked by a SHA-256 digest over canonical JSON, and a 1.1
+        revision planned for early 2027; IAB Tech Lab's own announcement was not read. The
+        <a href="legal.html">legal lens</a> covers what the format changes for the people who sign
+        a buy.</p>
+        <p class="source">Source: <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">IAB Tech Lab OpenProposal repository</a> · last verified 2027-01-01; <a href="https://ppc.land/iab-tech-labs-openproposal-1-0-gives-ai-ad-agents-43-fields-to-agree-on/" rel="noopener">PPC Land</a> (20 December 2026)</p>
+      </li>
+      <li>
+        <p class="changelog-date"><time datetime="2026-12-03">3 December 2026</time></p>
+        <p>AdCP 3.3 reached a stable release, ending the pre-release line that opened in October;
+        by the end of December the releases page marked v3.3.7 as Latest.
+        <span class="badge reported">reported</span> PPC Land dates the release to 3 December 2026,
+        as artifact 3.3.0, and describes it as the last planned 3.x minor version, with 4.0 next. It
+        reports scheduled and human-gated buying, delivery reporting for broadcast spots, print and
+        creators (largely experimental), and out-of-home items: structured screen locations and
+        venue counts on digital out-of-home network products, screen plays as a delivery term, and an
+        experimental impression-basis field with four tiers. The changelog was not read for this
+        entry.</p>
+        <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a> · last verified 2027-01-01; <a href="https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/" rel="noopener">PPC Land</a> (5 December 2026), corroborated by <a href="https://www.thekeyword.co/news/adcp-3-3-ai-agents-tv-print" rel="noopener">The Keyword</a></p>
+      </li>
       <li>
         <p class="changelog-date"><time datetime="2026-11-13">13 November 2026</time></p>
         <p>AdCP's stable line moved to v3.2.11, after v3.2.10 on 10 November; what the two releases
@@ -107,7 +142,8 @@
         has no entries yet for audio, connected TV or digital out-of-home. No IAB Tech Lab
         announcement of the extension was read, and the OpenProposal repository still showed the 22
         October date on 1 and 9 November, and again on 15 November, after the extended close, with
-        the draft still at v3.0-draft-1.</p>
+        the draft still at v3.0-draft-1; the revision arrived as OpenProposal 1.0 on 16 December
+        (see above).</p>
         <p class="source">Source: <a href="https://ppc.land/iab-tech-lab-extends-ai-ad-buying-standard-comments-to-november-10/" rel="noopener">PPC Land</a> (24 October 2026), last verified 2026-11-09; <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">IAB Tech Lab OpenProposal repository</a> · last verified 2026-11-15</p>
       </li>
       <li>
@@ -133,60 +169,21 @@
         <p class="changelog-date"><time datetime="2026-09-22">22 September 2026</time></p>
         <p><span class="badge announced">announced</span> IAB Tech Lab announced AAMP 3.0. Its new
         part, OpenProposal, is a draft, not a ratified standard, with public comment opened on
-        September 22, 2026 to run to October 22 — since reported as extended to November 10 (see
-        above). The draft defines 71 fields, of which only three need a
+        September 22, 2026 to run to October 22 — since reported as extended to November 10, and
+        followed by OpenProposal 1.0 on December 16 (see above). The draft defined 71 fields, of which only three need a
         round trip to the counterparty, and routes each line item to OpenDirect 2.1, the Deals API
         or OpenRTB 2.6. The <a href="legal.html">legal lens</a> covers what the draft changes for
         the people who sign a buy.</p>
         <p class="source">Source: <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">IAB Tech Lab OpenProposal repository</a>; <a href="https://www.iabuk.com/news-article/iab-tech-lab-introduces-aamp-30" rel="noopener">IAB UK</a> · last verified 2026-11-15</p>
-      </li>
-      <li>
-        <p class="changelog-date"><time datetime="2026-09-14">14 September 2026</time></p>
-        <p>The AdCP stable line moved to v3.1.23, the third tag in eight days: v3.1.21 on
-        September 9 and v3.1.22 on September 13 preceded it, replacing v3.1.20 of September 2 as
-        the latest tagged release. The documentation site's what's-new page for 3.1 still links its
-        normative specification at the 3.1.21 distribution path, one release behind the latest tag.
-        These tags were read from the release feed's titles and dates, not from their individual
-        changelogs.</p>
-        <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a>; <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-3-1" rel="noopener">AdCP documentation — what's new in 3.1</a> · last verified 2026-09-15</p>
-      </li>
-      <li>
-        <p class="changelog-date"><time datetime="2026-09-14">14 September 2026</time></p>
-        <p><span class="badge announced">announced</span> AdCP's 3.2 pre-release line reached its
-        fourth release candidate, v3.2.0-rc.3, with still no stable 3.2 release. The three
-        candidates after rc.0 deprecate cross-buy delivery aggregates and add a Reliable Reporting
-        capability with vendor measurement disclosure (rc.1, September 5); buyer and orchestrator
-        storyboards, restored viewability constraints and cursor pagination (rc.2, September 13);
-        and media-buy frequency capping and request-only targeting schemas (rc.3). The line has now
-        run twenty-eight days without converging on a stable release.</p>
-        <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a>; <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a> · last verified 2026-09-15</p>
-      </li>
-      <li>
-        <p class="changelog-date"><time datetime="2026-09-03">3 September 2026</time></p>
-        <p><span class="badge announced">announced</span> AdCP's 3.2 pre-release line reached a
-        release candidate, v3.2.0-rc.0, seventeen days and thirteen pre-releases after it opened,
-        and there is still no stable 3.2 release. Its changelog lists minor changes as well as
-        patches: inventory-local and IANA timezone semantics for daypart targeting, experimental
-        product-scoped identity-absence and reach-methodology declarations that require a reach
-        unit on frequency-only delivery, and digital-out-of-home share of voice defined as a
-        duration-weighted time share with seller-packaged slot contiguity parameters.</p>
-        <p class="source">Source: <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a>; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a> · last verified 2026-09-04</p>
-      </li>
-      <li>
-        <p class="changelog-date"><time datetime="2026-09-02">2 September 2026</time></p>
-        <p>The AdCP stable line moved to v3.1.20, replacing v3.1.19 of August 21 as the latest
-        tagged release and keeping the weekly-plus cadence. It is a patch release: it corrects the
-        schema used to validate universal creative-format pagination, and the OpenRTB and AdCOM
-        content-taxonomy mappings documented for IAB Content Taxonomy 3.0 and 2.2.</p>
-        <p class="source">Source: <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP GitHub releases</a>; <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a> · last verified 2026-09-04</p>
       </li>
     </ol>
     <p class="source">Older developments — AdCP's launch, the first agent-to-agent buy, the
     PubMatic and Butler/Till connected-TV campaign, the NBCUniversal cross-platform buys, Optable's
     Audience Agent inside PubMatic AgenticOS, the DanAds and Sigma Software Sales Agent for
     Publishers, AAMP 2.0, AAMP 2.3, the AAMP component tags past 2.3 (through v2.4.2 on August 18),
-    the opening of the AdCP 3.2 beta line on August 17 and its beta.4 to beta.10 run to September 1,
-    the v3.1.10 to v3.1.19 release runs, the
+    the opening of the AdCP 3.2 beta line on August 17, its beta.4 to beta.10 run to September 1
+    and its release candidates from rc.0 (September 3) onward, the v3.1.10 to v3.1.23 release
+    runs, the
     August 1 deprecation of AdCP v2, PMG's Alli integration, and Kochava's open beta — are kept in
     the timeline tables on the
     <a href="adcp.html">AdCP</a> and <a href="aamp.html">AAMP</a> pages; the two scope-overlap
