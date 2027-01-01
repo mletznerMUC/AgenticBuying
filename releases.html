@@ -35,10 +35,9 @@
     <h1>Release tracker — AdCP and AAMP</h1>
     <p class="lead">The last three releases of each protocol: what changed, why it matters, and
     how strong the evidence is. Version numbers are not comparable between the two projects.</p>
-    <p class="page-meta">Updated <time datetime="2026-11-15">15 November 2026</time> · every AdCP row,
-    the AAMP 3.0 row and the AAMP component row were re-checked on that date; the AAMP 2.3 and 2.0
-    rows on <time datetime="2026-11-01">1 November 2026</time>; the AdCP documentation
-    claims were last verified on <time datetime="2026-09-02">2 September 2026</time></p>
+    <p class="page-meta">Updated <time datetime="2027-01-01">1 January 2027</time> · every AdCP and
+    AAMP row, and the AdCP documentation claims, were re-checked on that date; changelog contents
+    carry their own dates in the source lines</p>
     <p class="source">Primary sources: <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP releases</a> · <a href="https://iabtechlab.com/standards/aamp-agentic-advertising-management-protocols/" rel="noopener">AAMP standards page</a></p>
     <p class="source">Claims are badged by evidence strength; unbadged statements are verified against their cited source.</p>
     <ul class="badge-legend">
@@ -54,16 +53,16 @@
     version comparably, so their releases are tracked in separate tables and the numbers should
     never be read across them.</p>
     <p><strong>AdCP tags the specification itself.</strong> Releases land on GitHub at a
-    weekly-plus cadence, and three lines are active at once: 3.2 as the current stable line since
-    1 October 2026, and 3.1 and 3.0 still receiving maintenance releases; a 3.3 pre-release line
-    opened on 22 October 2026. Version numbers can be skipped: 3.2 shipped as 3.2.1 because 3.2.0
+    weekly-plus cadence, and several lines are active at once: 3.3 as the current stable line since
+    December 2026, and 3.2 and 3.1 still receiving maintenance releases (3.0's last tag is from
+    October); a 4.0 pre-release line opened on 13 December 2026. Version numbers can be skipped: 3.2 shipped as 3.2.1 because 3.2.0
     was withdrawn.</p>
     <p><strong>AAMP announces framework milestones and versions its component repositories
     separately.</strong> Component tags run ahead of the announced milestones — buyer-agent and
     seller-agent passed through v2.1.x and v2.2.x between the 2.0 and 2.3 announcements, and
     stand at v2.4.2 while the last shipped milestone is 2.3. A component version is therefore
-    not a protocol version. AAMP 3.0, announced on 22 September 2026, is a draft out for
-    comment rather than a release, and is listed as such.</p>
+    not a protocol version. AAMP 3.0 was announced on 22 September 2026 as a draft out for
+    comment; its OpenProposal format reached version 1.0 on 16 December 2026.</p>
     <p>A higher number says nothing about maturity or scope. Each table below states what one
     release means for that project, and lists stable releases before pre-releases. For the
     surrounding history — launches, deployments, and governance — see the timelines on
@@ -79,14 +78,20 @@
         </thead>
         <tbody role="rowgroup">
           <tr role="row">
-            <th role="rowheader" scope="row">3.2 — current stable<br>v3.2.11 · <time datetime="2026-11-13">13 Nov 2026</time></th>
-            <td role="cell" data-label="What changed">First stable as v3.2.1 on 1 October, after seven release candidates (rc.7 on 27 September), then stable tags through v3.2.9 (9 November), v3.2.10 (10 November) and v3.2.11; the contents of v3.2.2 to v3.2.11 were not read. The line adds CTV, DOOH and static-OOH surface, audio VAST, <code>brand.json</code> authentication, Reliable Reporting, storyboards, cursor pagination and frequency capping. No 3.2.0: it was cut by accident and withdrawn.</td>
+            <th role="rowheader" scope="row">3.3 — current stable<br>v3.3.7 · <time datetime="2026-12-20">20 Dec 2026</time></th>
+            <td role="cell" data-label="What changed">The betas of October and November led to a stable line, with v3.3.5 (16 December), v3.3.6 (19 December) and v3.3.7, marked Latest. The betas added <code>request_account</code>, measurement provenance, seller offers, live creative updates and match-key schemas, each marked experimental. <span class="badge reported">reported</span> PPC Land dates 3.3.0 to 3 December and reports structured DOOH screen locations, screen plays as a delivery term and an experimental impression-basis field; the changelog was not read.</td>
+            <td role="cell" data-label="Why it matters">The current base to build on, and by PPC Land&#8217;s account the last planned 3.x minor before 4.0.</td>
+            <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
+          </tr>
+          <tr role="row">
+            <th role="rowheader" scope="row">3.2 — maintenance<br>v3.2.14 · <time datetime="2026-12-20">20 Dec 2026</time></th>
+            <td role="cell" data-label="What changed">First stable as v3.2.1 on 1 October, after seven release candidates (rc.7 on 27 September), then stable tags through v3.2.11 (13 November), v3.2.13 (19 December) and v3.2.14; the contents of v3.2.2 onward were not read. The line adds CTV, DOOH and static-OOH surface, audio VAST, <code>brand.json</code> authentication, Reliable Reporting, storyboards, cursor pagination and frequency capping. No 3.2.0: it was cut by accident and withdrawn.</td>
             <td role="cell" data-label="Why it matters">The stable base now extends past display into out-of-home and audio. The static out-of-home contract is marked experimental in 3.2.</td>
             <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
           </tr>
           <tr role="row">
-            <th role="rowheader" scope="row">3.1 — maintenance<br>v3.1.33 · <time datetime="2026-11-09">9 Nov 2026</time></th>
-            <td role="cell" data-label="What changed">Weekly-plus tags continued through September, October and into November — v3.1.24 on 23 September, v3.1.31 on 30 October, v3.1.32 on 5 November, then v3.1.33.</td>
+            <th role="rowheader" scope="row">3.1 — maintenance<br>v3.1.35 · <time datetime="2026-12-21">21 Dec 2026</time></th>
+            <td role="cell" data-label="What changed">Tags continued through the autumn — v3.1.24 on 23 September, v3.1.31 on 30 October, v3.1.33 on 9 November — and on to v3.1.35.</td>
             <td role="cell" data-label="Why it matters">Stable until 3.2.1, and why this site withdrew its former roadmap section: those &#8220;future&#8221; items ship here.</td>
             <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
           </tr>
@@ -97,15 +102,15 @@
             <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
           </tr>
           <tr role="row">
-            <th role="rowheader" scope="row">3.3 — pre-release<br>v3.3.0-beta.6 · <time datetime="2026-11-13">13 Nov 2026</time></th>
-            <td role="cell" data-label="What changed">A new pre-release line: v3.3.0-beta.0 on 22 October, then betas through beta.6. Up to beta.5 they add <code>request_account</code>, measurement provenance, seller offers, live creative updates and match-key schemas, each marked experimental, and move <code>sales-fixed-rate</code> from preview to stable; beta.6 was not read. No out-of-home item appears in the sections read, which run from beta.5 back to partway through beta.1.</td>
-            <td role="cell" data-label="Why it matters">Not a release to build on: the beta.0 notes say to use it in development and staging, not production.</td>
+            <th role="rowheader" scope="row">4.0 — pre-release<br>v4.0.0-beta.1 · <time datetime="2026-12-26">26 Dec 2026</time></th>
+            <td role="cell" data-label="What changed">A new pre-release line: v4.0.0-beta.0 on 13 December, then beta.1, marked pre-release. Its contents were not read.</td>
+            <td role="cell" data-label="Why it matters">Not a release to build on. A new major number may break 3.x compatibility; whether it does was not checked.</td>
             <td role="cell" data-label="Status"><span class="badge announced">announced</span></td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="source">Sources: <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP releases</a> · <a href="https://github.com/adcontextprotocol/adcp/blob/main/CHANGELOG.md" rel="noopener">CHANGELOG.md</a> · <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-3-1" rel="noopener">What&#8217;s new in 3.1</a> · <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">What&#8217;s new in v3</a> · the release tags and dates last verified 2026-11-15, the 3.3 changelog contents 2026-11-09, the 3.2 changelog contents 2026-10-01, the documentation claims 2026-09-02</p>
+    <p class="source">Sources: <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP releases</a> · <a href="https://github.com/adcontextprotocol/adcp/blob/main/CHANGELOG.md" rel="noopener">CHANGELOG.md</a> · <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-3-1" rel="noopener">What&#8217;s new in 3.1</a> · <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">What&#8217;s new in v3</a> · <a href="https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/" rel="noopener">PPC Land on AdCP 3.3</a> (5 December 2026) · the release tags and dates and the documentation claims last verified 2027-01-01, the 3.3 beta changelog contents 2026-11-09, the 3.2 changelog contents 2026-10-01</p>
 
     <h2>AAMP</h2>
     <p>One release is either an announced framework milestone or a tagged component release.
@@ -118,10 +123,10 @@
         </thead>
         <tbody role="rowgroup">
           <tr role="row">
-            <th role="rowheader" scope="row">AAMP 3.0<br>Announced milestone · <time datetime="2026-09-22">22 Sep 2026</time></th>
-            <td role="cell" data-label="What changed">Adds OpenProposal, a draft proposal format of 71 fields, only three needing a round trip to the counterparty, that routes line items to OpenDirect 2.1, the Deals API or OpenRTB 2.6. Public comment was set to close on 22 October 2026. <span class="badge reported">reported</span> PPC Land reports it extended to 10 November 2026; on 15 November the repository still showed 22 October and v3.0-draft-1.</td>
-            <td role="cell" data-label="Why it matters">A draft, not a ratified standard: nothing in it is yet a release to build on.</td>
-            <td role="cell" data-label="Status"><span class="badge announced">announced</span></td>
+            <th role="rowheader" scope="row">AAMP 3.0 — OpenProposal 1.0<br>Released · <time datetime="2026-12-16">16 Dec 2026</time></th>
+            <td role="cell" data-label="What changed">Announced on 22 September 2026 with OpenProposal as a draft for comment; OpenProposal 1.0 followed, revised from the comments, with the core fields and the out-of-home profile normative and the other channel profiles provisional. <span class="badge reported">reported</span> PPC Land reports 43 core fields and a 1.1 revision planned for early 2027.</td>
+            <td role="cell" data-label="Why it matters">The first AAMP artifact past draft since 2.3, and the first with a final out-of-home profile; the other channels may still change.</td>
+            <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
           </tr>
           <tr role="row">
             <th role="rowheader" scope="row">AAMP 2.3<br>Framework milestone · <time datetime="2026-07-30">30 Jul 2026</time></th>
@@ -138,13 +143,13 @@
           <tr role="row">
             <th role="rowheader" scope="row">Components v2.4.2<br>Component release · <time datetime="2026-08-18">18 Aug 2026</time></th>
             <td role="cell" data-label="What changed">seller-agent v2.4.0 and v2.4.1 on 4 and 5 August, buyer-agent v2.4.1 and iab-agentic-primitives v0.5.1 on 10 August, then buyer-agent and seller-agent v2.4.2 on 18 August.</td>
-            <td role="cell" data-label="Why it matters">SDK maintenance, not a new framework generation: no announcement names an &#8220;AAMP 2.4&#8221;. No component has tagged since, as of 15 November 2026.</td>
+            <td role="cell" data-label="Why it matters">SDK maintenance, not a new framework generation: no announcement names an &#8220;AAMP 2.4&#8221;. No component has tagged since, as of 1 January 2027.</td>
             <td role="cell" data-label="Status"><span class="badge reported">reported</span></td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="source">Sources: <a href="https://www.prnewswire.com/news-releases/iab-tech-lab-releases-aamp-2-3--bringing-enterprise-grade-infrastructure-and-privacy-diligence-to-agentic-advertising-302838652.html" rel="noopener">PR Newswire (AAMP 2.3)</a> · <a href="https://iabtechlab.com/aamp-2-0-release-brings-transaction-ready-buyer-and-seller-agent-sdks/" rel="noopener">IAB Tech Lab (AAMP 2.0)</a> · <a href="https://github.com/IABTechLab/buyer-agent/releases" rel="noopener">buyer-agent releases</a> · <a href="https://github.com/IABTechLab/seller-agent/releases" rel="noopener">seller-agent releases</a> · <a href="https://github.com/IABTechLab/iab-agentic-primitives/releases" rel="noopener">iab-agentic-primitives releases</a> · <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">OpenProposal repository</a> and <a href="https://www.iabuk.com/news-article/iab-tech-lab-introduces-aamp-30" rel="noopener">IAB UK</a> (AAMP 3.0) · <a href="https://ppc.land/iab-tech-lab-extends-ai-ad-buying-standard-comments-to-november-10/" rel="noopener">PPC Land</a> (the comment-period extension) · the AAMP 3.0 and component rows last verified 2026-11-15 (the PPC Land extension report 2026-11-09), the AAMP 2.3 and 2.0 rows 2026-11-01</p>
+    <p class="source">Sources: <a href="https://www.prnewswire.com/news-releases/iab-tech-lab-releases-aamp-2-3--bringing-enterprise-grade-infrastructure-and-privacy-diligence-to-agentic-advertising-302838652.html" rel="noopener">PR Newswire (AAMP 2.3)</a> · <a href="https://iabtechlab.com/aamp-2-0-release-brings-transaction-ready-buyer-and-seller-agent-sdks/" rel="noopener">IAB Tech Lab (AAMP 2.0)</a> · <a href="https://github.com/IABTechLab/buyer-agent/releases" rel="noopener">buyer-agent releases</a> · <a href="https://github.com/IABTechLab/seller-agent/releases" rel="noopener">seller-agent releases</a> · <a href="https://github.com/IABTechLab/iab-agentic-primitives/releases" rel="noopener">iab-agentic-primitives releases</a> · <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">OpenProposal repository</a> and <a href="https://www.iabuk.com/news-article/iab-tech-lab-introduces-aamp-30" rel="noopener">IAB UK</a> (AAMP 3.0) · <a href="https://ppc.land/iab-tech-lab-extends-ai-ad-buying-standard-comments-to-november-10/" rel="noopener">PPC Land</a> (the comment-period extension) · <a href="https://ppc.land/iab-tech-labs-openproposal-1-0-gives-ai-ad-agents-43-fields-to-agree-on/" rel="noopener">PPC Land</a> (OpenProposal 1.0, 20 December 2026) · every AAMP row last verified 2027-01-01 (the PPC Land extension report 2026-11-09)</p>
   </main>
   <footer class="site-footer">
     <div class="inner">
