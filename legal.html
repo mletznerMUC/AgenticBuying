@@ -39,13 +39,15 @@
     Protocol, and AAMP, IAB Tech Lab's Agentic Advertising Management Protocols), and where
     liability sits at each step. Written for in-house counsel, contract managers and compliance
     teams who need to understand the process before they can allocate its risks.</p>
-    <p class="page-meta">Updated <time datetime="2026-11-15">15 November 2026</time> · the AAMP 3.0,
-    agent-registry and AAMP component-gap claims were re-checked on that date, and the Product
-    Liability Directive and AI Act Art. 50 dates are marked reported because EUR-Lex could not be
-    read that day; the overlap and AdCP governance and
-    contract-state claims on <time datetime="2026-11-01">1 November 2026</time>; the remaining claims, including every legal source, were last verified on
-    <time datetime="2026-10-01">1 October 2026</time>; each claim carries its own verification date
-    in its source line</p>
+    <p class="page-meta">Updated <time datetime="2026-12-16">16 December 2026</time> · the protocol
+    claims (AAMP 3.0 and OpenProposal, the agent registry, the AAMP component gaps, the
+    13-function overlap report, AdCP governance, the <code>create_media_buy</code> contract
+    states and ARTF) were re-checked on that date. The legal sources could not be re-read that
+    day: EUR-Lex and curia returned no readable content and gesetze-im-internet.de timed out. So
+    the Product Liability Directive, AI Act Art. 50, ePrivacy/§ 25 TDDDG and C-604/22 facts are
+    marked reported, and every statute cited was last verified on
+    <time datetime="2026-10-01">1 October 2026</time>. Each claim carries its own verification
+    date in its source line</p>
     <p class="source">Claims are badged by evidence strength; unbadged statements are verified against their cited source.</p>
     <ul class="badge-legend">
       <li><span class="badge shipped">shipped</span> released or in production</li>
@@ -170,7 +172,7 @@
       dashed, tagged INFRA); the registry is a directory, not a party to the deal. Both protocol
       families use the same set of roles; where one family names a role and the other does not,
       the step below says so. Source: <a href="https://docs.adcontextprotocol.org/dist/docs/3.1.21/intro" rel="noopener">AdCP introduction (3.1.21)</a>;
-      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing the AAMP initiative</a> · last verified 2026-10-01</figcaption>
+      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing the AAMP initiative</a> · last verified 2026-12-16</figcaption>
     </figure>
 
     <p>How to read the message tables: a row whose "Who acts" column says <em>person</em> is a
@@ -227,7 +229,7 @@
         "mandate" object. Authority limits stay in the buyer's own systems and contracts.</li>
       </ul>
       <p class="source">Source: <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP 3.0, what's new</a>;
-      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a> · last verified 2026-10-01</p>
+      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a> · last verified 2026-12-16</p>
       <h3>Legal lens</h3>
       <details class="legal-risk" open>
         <summary>High exposure — attribution of agent declarations</summary>
@@ -253,10 +255,11 @@
         <summary>Medium exposure — liability of the agent's provider</summary>
         <p>If the agent software malfunctions, recourse against its vendor depends on the license
         or SaaS terms, which often cap liability. The revised Product Liability Directive
-        (EU) 2024/2853 treats software as a product; member states must transpose it by
-        9 December 2026. <span class="badge reported">reported</span> That deadline was last
+        (EU) 2024/2853 treats software as a product; member states had to transpose it by
+        9 December 2026, a deadline that has now passed. <span class="badge reported">reported</span> That deadline was last
         confirmed against EUR-Lex on 1 October 2026; the official text could not be read on
-        15 November 2026, so it has not been re-checked since.</p>
+        15 November or 16 December 2026, so it has not been re-checked since. Member-state
+        transposition status has not been researched.</p>
         <p><strong>Risk sits with:</strong> the agent technology provider, to the extent agreed.<br>
         <strong>Mitigation:</strong> service levels, a warranty that configured limits are
         enforced, carve-outs from the liability cap for orders outside the mandate, insurance.</p>
@@ -269,7 +272,7 @@
         <li>Does the agent vendor contract cover losses from orders outside configured limits?</li>
       </ul>
       <p class="source">Legal sources: <a href="https://www.gesetze-im-internet.de/bgb/__164.html" rel="noopener">§ 164 BGB</a>;
-      <a href="https://eur-lex.europa.eu/eli/dir/2024/2853/oj" rel="noopener">Directive (EU) 2024/2853</a> · last verified 2026-10-01; EUR-Lex returned no readable content on 2026-11-15</p>
+      <a href="https://eur-lex.europa.eu/eli/dir/2024/2853/oj" rel="noopener">Directive (EU) 2024/2853</a> · last verified 2026-10-01; EUR-Lex returned no readable content on 2026-11-15 or 2026-12-16, and gesetze-im-internet.de timed out on 2026-12-16</p>
     </section>
 
     <!-- ===================== STEP 2 ===================== -->
@@ -323,7 +326,7 @@
       </ul>
       <p class="source">Source: <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP 3.0, what's new</a>;
       <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a>;
-      <a href="https://ppc.land/iab-tech-lab-gives-industry-until-october-22-to-weigh-in-on-aamp-3-0/" rel="noopener">PPC Land</a> (registry count, re-checked 2026-11-15) · last verified 2026-10-01</p>
+      <a href="https://ppc.land/iab-tech-lab-gives-industry-until-october-22-to-weigh-in-on-aamp-3-0/" rel="noopener">PPC Land</a> (registry count) · last verified 2026-12-16</p>
       <h3>Legal lens</h3>
       <details class="legal-risk" open>
         <summary>Medium exposure — impersonation and unauthorized resale</summary>
@@ -401,15 +404,16 @@
         and responses to briefs. It is at <code>v3.0-draft-1</code>, with public comment set to
         close on 22 October 2026. <span class="badge reported">reported</span> PPC Land reports
         the period extended to 10 November 2026; the repository still showed 22 October on
-        1, 9 and 15 November, with the draft still at v3.0-draft-1.</li>
+        1, 9 and 15 November and again on 16 December 2026, with the draft still at
+        v3.0-draft-1 five weeks after the extended close.</li>
         <li>The draft has 71 fields, and only three of them need a negotiation round trip. The
         repository marks each field's mutability with seven markers; the four-category grouping
         this page gave earlier was not found there.</li>
       </ul>
-      <p class="source">Source: <a href="https://docs.adcontextprotocol.org/dist/docs/3.1.21/intro" rel="noopener">AdCP introduction (3.1.21)</a> · last verified 2026-10-01;
+      <p class="source">Source: <a href="https://docs.adcontextprotocol.org/dist/docs/3.1.21/intro" rel="noopener">AdCP introduction (3.1.21)</a>;
       <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">IAB Tech Lab OpenProposal repository</a>;
       <a href="https://www.iabuk.com/news-article/iab-tech-lab-introduces-aamp-30" rel="noopener">IAB UK</a>;
-      <a href="https://ppc.land/iab-tech-lab-extends-ai-ad-buying-standard-comments-to-november-10/" rel="noopener">PPC Land</a> (the extension, last verified 2026-11-09) · the repository last verified 2026-11-15</p>
+      <a href="https://ppc.land/iab-tech-lab-extends-ai-ad-buying-standard-comments-to-november-10/" rel="noopener">PPC Land</a> (the extension) · last verified 2026-12-16</p>
       <h3>Legal lens</h3>
       <details class="legal-risk" open>
         <summary>Medium exposure — binding offer or invitation to treat?</summary>
@@ -454,7 +458,7 @@
       <p class="source">Legal sources: <a href="https://eur-lex.europa.eu/eli/dir/2016/943/oj" rel="noopener">Directive (EU) 2016/943</a>;
       <a href="https://www.gesetze-im-internet.de/geschgehg/" rel="noopener">GeschGehG</a>;
       <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12008E101" rel="noopener">Art. 101 TFEU</a>;
-      <a href="https://www.gesetze-im-internet.de/bgb/__311.html" rel="noopener">§ 311 BGB</a> · last verified 2026-10-01</p>
+      <a href="https://www.gesetze-im-internet.de/bgb/__311.html" rel="noopener">§ 311 BGB</a> · last verified 2026-10-01; not re-read on 2026-12-16</p>
     </section>
 
     <!-- ===================== STEP 4 ===================== -->
@@ -498,7 +502,7 @@
         agents.</li>
       </ul>
       <p class="source">Source: <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP 3.0, what's new</a>;
-      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a> · last verified 2026-10-01</p>
+      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a> · last verified 2026-12-16</p>
       <h3>Legal lens</h3>
       <details class="legal-risk" open>
         <summary>High exposure — lawful basis and consent</summary>
@@ -506,7 +510,10 @@
         under Art. 5(3) of the ePrivacy Directive, in Germany § 25 TDDDG; profiling needs a
         lawful basis under Art. 6 GDPR. The Court of Justice of the EU held in C-604/22
         (IAB Europe) that a consent string of the Transparency and Consent Framework can be
-        personal data.</p>
+        personal data. <span class="badge reported">reported</span> The ePrivacy and § 25 TDDDG
+        texts and the C-604/22 judgment were last confirmed on 1 October 2026; on 16 December
+        2026 gesetze-im-internet.de timed out and the curia page returned no readable content,
+        so they have not been re-checked since.</p>
         <p><strong>Risk sits with:</strong> the advertiser, data provider and publisher, depending on their roles.<br>
         <strong>Mitigation:</strong> consent signals travel with the data; warranties of lawful
         collection; audit rights.</p>
@@ -540,7 +547,7 @@
       <a href="https://www.gesetze-im-internet.de/ttdsg/__25.html" rel="noopener">§ 25 TDDDG</a>;
       <a href="https://eur-lex.europa.eu/eli/reg/2022/2065/oj" rel="noopener">Digital Services Act (EU) 2022/2065</a>;
       <a href="https://curia.europa.eu/juris/liste.jsf?num=C-604/22" rel="noopener">C-604/22</a>;
-      <a href="https://curia.europa.eu/juris/liste.jsf?num=C-40/17" rel="noopener">C-40/17</a> · last verified 2026-10-01</p>
+      <a href="https://curia.europa.eu/juris/liste.jsf?num=C-40/17" rel="noopener">C-40/17</a> · last verified 2026-10-01; not re-read on 2026-12-16 (gesetze-im-internet.de timed out, EUR-Lex and curia returned no readable content)</p>
     </section>
 
     <!-- ===================== STEP 5 ===================== -->
@@ -596,7 +603,7 @@
       </ul>
       <p class="source">Source: <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP 3.0, what's new</a>;
       <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a>;
-      <a href="https://github.com/IABTechLab/AAMP" rel="noopener">AAMP repository</a> · last verified 2026-10-01</p>
+      <a href="https://github.com/IABTechLab/AAMP" rel="noopener">AAMP repository</a> · last verified 2026-12-16</p>
       <h3>Legal lens</h3>
       <details class="legal-risk" open>
         <summary>High exposure — automation is no defense</summary>
@@ -631,7 +638,7 @@
         <li>Who on the buyer side may approve escalations?</li>
       </ul>
       <p class="source">Legal sources: <a href="https://www.gesetze-im-internet.de/heilmwerbg/" rel="noopener">HWG</a>;
-      <a href="https://www.gesetze-im-internet.de/agg/" rel="noopener">AGG</a> · last verified 2026-10-01</p>
+      <a href="https://www.gesetze-im-internet.de/agg/" rel="noopener">AGG</a> · last verified 2026-10-01; not re-read on 2026-12-16</p>
     </section>
 
     <!-- ===================== STEP 6 ===================== -->
@@ -672,9 +679,10 @@
         <li><code>create_media_buy</code> requires an account, a brand, flight dates, and either
         packages or a <code>proposal_id</code> with a total budget. <code>po_number</code> and
         <code>invoice_recipient</code> are optional.</li>
-        <li>The response is <code>completed</code> (synchronous, with a <code>media_buy_id</code>),
-        <code>working</code> (short-running) or <code>submitted</code> (hours or days). Sellers
-        must return <code>submitted</code> when a guaranteed product is ordered and the seller
+        <li>The response schemas distinguish a synchronous success, with a
+        <code>media_buy_id</code>, from a <code>submitted</code> response for work that takes
+        hours or days; the reference's response-time note also names <code>working</code>
+        alongside <code>completed</code> and <code>submitted</code>. Sellers must return <code>submitted</code> when a guaranteed product is ordered and the seller
         requires insertion-order approval.</li>
         <li>An optional <code>idempotency_key</code> makes retries safe: a repeated message is not
         a second order.</li>
@@ -689,8 +697,8 @@
         <li>Agentic Direct provides the communication layer between buyer and seller agents.</li>
       </ul>
       <p class="source">Source: <a href="https://docs.adcontextprotocol.org/docs/media-buy/task-reference/create_media_buy" rel="noopener">AdCP, create_media_buy reference</a>;
-      <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">IAB Tech Lab OpenProposal repository</a> · last verified 2026-11-01;
-      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a> · last verified 2026-10-01</p>
+      <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">IAB Tech Lab OpenProposal repository</a>;
+      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a> · last verified 2026-12-16</p>
       <h3>Legal lens</h3>
       <details class="legal-risk" open>
         <summary>High exposure — when exactly is the contract concluded?</summary>
@@ -735,7 +743,7 @@
         <li>Is a signed framework agreement in place with every seller our agent can reach?</li>
         <li>Above which value is human approval mandatory on our side too?</li>
       </ul>
-      <p class="source">Legal sources: <a href="https://www.gesetze-im-internet.de/bgb/__119.html" rel="noopener">§ 119 BGB</a> · last verified 2026-10-01</p>
+      <p class="source">Legal sources: <a href="https://www.gesetze-im-internet.de/bgb/__119.html" rel="noopener">§ 119 BGB</a> · last verified 2026-10-01; not re-read on 2026-12-16</p>
     </section>
 
     <!-- ===================== STEP 7 ===================== -->
@@ -786,7 +794,7 @@
       </ul>
       <p class="source">Source: <a href="https://docs.adcontextprotocol.org/dist/docs/3.1.21/intro" rel="noopener">AdCP introduction (3.1.21)</a>;
       <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP 3.0, what's new</a>;
-      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a> · last verified 2026-10-01</p>
+      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a> · last verified 2026-12-16</p>
       <h3>Legal lens</h3>
       <details class="legal-risk" open>
         <summary>High exposure — intellectual property in AI-generated creatives</summary>
@@ -812,7 +820,7 @@
         applicable from 2 August 2026; watch for changes through the EU's Digital Omnibus
         proposals. <span class="badge reported">reported</span> The article and its date were last
         confirmed against EUR-Lex on 1 October 2026; the official text could not be read on
-        15 November 2026, so whether the Digital Omnibus has changed either has not been checked.
+        15 November or 16 December 2026, so whether the Digital Omnibus has changed either has not been checked.
         Unfair-competition law (UWG) prohibits misleading claims and requires ads to
         be recognizable as ads.</p>
         <p><strong>Risk sits with:</strong> the advertiser; the publisher for labeling.<br>
@@ -826,7 +834,7 @@
         <li>Are AI-generated assets labeled where the law requires it?</li>
       </ul>
       <p class="source">Legal sources: <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" rel="noopener">AI Act (EU) 2024/1689</a>;
-      <a href="https://www.gesetze-im-internet.de/uwg_2004/" rel="noopener">UWG</a> · last verified 2026-10-01; EUR-Lex returned no readable content on 2026-11-15</p>
+      <a href="https://www.gesetze-im-internet.de/uwg_2004/" rel="noopener">UWG</a> · last verified 2026-10-01; EUR-Lex returned no readable content on 2026-11-15 or 2026-12-16, and the UWG was not re-read on 2026-12-16</p>
     </section>
 
     <!-- ===================== STEP 8 ===================== -->
@@ -876,7 +884,7 @@
       </ul>
       <p class="source">Source: <a href="https://docs.adcontextprotocol.org/dist/docs/3.1.21/intro" rel="noopener">AdCP introduction (3.1.21)</a>;
       <a href="https://docs.adcontextprotocol.org/docs/media-buy/task-reference/create_media_buy" rel="noopener">AdCP, create_media_buy reference</a>;
-      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a> · last verified 2026-10-01</p>
+      <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a> · last verified 2026-12-16</p>
       <h3>Legal lens</h3>
       <details class="legal-risk" open>
         <summary>Medium exposure — changes inside or outside the mandate</summary>
@@ -955,8 +963,8 @@
         <li>No standardized governance audit log is published among the AAMP components.</li>
       </ul>
       <p class="source">Source: <a href="https://docs.adcontextprotocol.org/dist/docs/3.1.21/intro" rel="noopener">AdCP introduction (3.1.21)</a>;
-      <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP 3.0, what's new</a> · last verified 2026-10-01;
-      <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">IAB Tech Lab OpenProposal repository</a> · last verified 2026-11-15</p>
+      <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP 3.0, what's new</a>;
+      <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">IAB Tech Lab OpenProposal repository</a> · last verified 2026-12-16</p>
       <h3>Legal lens</h3>
       <details class="legal-risk" open>
         <summary>Medium exposure — which numbers count?</summary>
@@ -992,7 +1000,7 @@
       </ul>
       <p class="source">Legal sources: <a href="https://www.gesetze-im-internet.de/zpo/__286.html" rel="noopener">§ 286 ZPO</a>;
       <a href="https://www.gesetze-im-internet.de/hgb/__257.html" rel="noopener">§ 257 HGB</a>;
-      <a href="https://www.gesetze-im-internet.de/ao_1977/__147.html" rel="noopener">§ 147 AO</a> · last verified 2026-10-01</p>
+      <a href="https://www.gesetze-im-internet.de/ao_1977/__147.html" rel="noopener">§ 147 AO</a> · last verified 2026-10-01; not re-read on 2026-12-16</p>
     </section>
 
     <!-- ===================== LIABILITY ===================== -->
@@ -1150,13 +1158,13 @@
     </div>
     <p class="source">Source: <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP 3.0, what's new</a>;
     <a href="https://iabtechlab.com/framing-the-agentic-advertising-management-protocols-aamp-initiative/" rel="noopener">IAB Tech Lab, framing AAMP</a>;
-    <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">OpenProposal repository</a> · the AAMP column's governance, rights-licensing and audit-log gaps and the AdCP rights and audit-log tasks last verified 2026-11-15; the rest 2026-10-01</p>
+    <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">OpenProposal repository</a> · last verified 2026-12-16</p>
     <p>The two families overlap and partly compete. <span class="badge reported">reported</span>
     IAB Tech Lab's chief operating officer has said they overlap on 13 functions, according to
     PPC Land; no primary statement has been located. In practice a seller may need to support
     both, so contracts are more durable if they are protocol-neutral and refer to
     "agent-transmitted orders" rather than to one protocol.</p>
-    <p class="source">Source: <a href="https://ppc.land/iab-tech-lab-gives-industry-until-october-22-to-weigh-in-on-aamp-3-0/" rel="noopener">PPC Land</a> · last verified 2026-11-01</p>
+    <p class="source">Source: <a href="https://ppc.land/iab-tech-lab-gives-industry-until-october-22-to-weigh-in-on-aamp-3-0/" rel="noopener">PPC Land</a> · last verified 2026-12-16</p>
 
     <h2 id="glossary">Glossary</h2>
     <dl>

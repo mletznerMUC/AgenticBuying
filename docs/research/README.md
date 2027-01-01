@@ -6,8 +6,33 @@ note here.
 
 ## Current notes
 
+- [`adcp-aamp-2026-12-16.md`](adcp-aamp-2026-12-16.md) — *AdCP and AAMP refresh*, verified
+  2026-12-16. **The latest note; read it for the current release lines and counts.**
+  - **Scope.** There were 20 verify shards and no discovery output. Of 116 verdicts, 89 reached
+    their source and 27 did not. The unreached sources were EUR-Lex, gesetze-im-internet.de,
+    curia, the NBCUniversal release (503), MediaPost, lbbonline, AdQuick, the IAB DOOH guide,
+    Route and the SDAW folder. No unreached claim had its verification date advanced.
+  - **Release lines.** AdCP 3.3 is generally available: v3.3.0 on 4 December, and **v3.3.4** is
+    the latest (6 December). The maintenance lines are at v3.2.12 and v3.1.34 (20 November). A
+    **4.0 pre-release line** opened with v4.0.0-beta.0 on 13 December. The release contents were
+    not read.
+  - **Counts.** Membership is 172+. The registry has 35 agents, with no uncategorized entry.
+  - **AAMP.** About seventeen weeks without a component tag. OpenProposal is still at
+    v3.0-draft-1.
+  - **Corrections and badges.** The following were corrected:
+    - the AAO board and tiers;
+    - AAMP's naming history and its three pillars;
+    - the showdown dates;
+    - the OpenOOH version;
+    - the `create_media_buy` states.
+
+    The DOOH latency figures were withdrawn. The Geopath pilot moved from `reported` back to
+    `announced`. Displayce, Pinterest, NBCUniversal, PubMatic's guardrails and the 3.0.x line moved
+    to `reported`. On `legal.html`, the § 25 TDDDG, C-604/22 and cited-statute facts moved to
+    `reported`, and the PLD deadline is now past tense.
+  - **Out-of-home.** No SDAW norm-level claim was touched; the extracts stood as the authority.
 - [`adcp-aamp-2026-11-15.md`](adcp-aamp-2026-11-15.md) — *AdCP and AAMP refresh*, verified
-  2026-11-15. **The latest note; read it for the current release lines and counts.**
+  2026-11-15. **Superseded on the release lines and counts by the note above.**
   - **Scope.** Four verify shards and no discovery output. Twenty claims were due and fifteen
     reached their source. Geopath, the VIOOH rollout and AdQuick returned 403 again, and EUR-Lex
     returned empty content for both legal dates.
@@ -222,27 +247,48 @@ more; the 2026-09-08 SDAW note opened seven, listed below and also published on
 `sdaw.html`; the 2026-09-15 refresh closed none and opened four; the 2026-10-01 refresh
 closed two, narrowed one and opened five; the 2026-11-01 refresh closed one, narrowed three
 and opened five; the 2026-11-09 refresh closed none, narrowed two and opened none; the
-2026-11-15 refresh closed none, sharpened one and opened none. The ones that most affect the
-site's accuracy:
+2026-11-15 refresh closed none, sharpened one and opened none; the 2026-12-16 refresh closed two,
+sharpened two and opened five. The ones that most affect the site's accuracy:
 
-- **Whether the EU Digital Omnibus changes AI Act Art. 50's application date (2 August 2026)
-  or the Product Liability Directive's transposition deadline (9 December 2026)**, both cited
-  on `legal.html`. Opened by the 2026-10-01 legal note; tracked as `legal-ai-act-art50-date` and
-  `legal-pld-software-transposition`. Sharpened on 2026-11-15. EUR-Lex returned empty content
-  (HTTP 202) to the refresh's fetch, so neither date could be re-read, and both are now badged
-  `reported` with their 2026-10-01 date kept. The PLD deadline falls on 9 December, so the next
-  run should read the text by another route, such as the Official Journal PDF or a member-state
-  transposition notice, and check the Omnibus legislative file.
-- **What AdCP v3.2.2 to v3.2.11 and v3.3.0-beta.6 contain**, including whether any 3.2.x patch
-  touches the out-of-home schema or graduates the static-OOH contract from experimental. Widened
-  on 2026-11-15 by v3.2.10, v3.2.11 and beta.6. The 3.3 betas are partly read (beta.5 back to
-  partway through beta.1): they add experimental account requests, seller offers, measurement
-  provenance, live creative updates and match keys, and contain no out-of-home item. The 3.2.x
-  sections lie beyond the first 100k characters of the changelog and are still unread. Next step:
-  read the raw file from an offset.
+- **Whether the Product Liability Directive was transposed by its 9 December 2026 deadline, and
+  whether the EU Digital Omnibus changes AI Act Art. 50's application date (2 August 2026)**, both
+  cited on `legal.html`.
+  - Opened by the 2026-10-01 legal note; tracked as `legal-ai-act-art50-date` and
+    `legal-pld-software-transposition`.
+  - Sharpened on 2026-11-15 and again on 2026-12-16. EUR-Lex returned empty content on both runs,
+    so neither date has been re-read since 2026-10-01, and both stay `reported`. The deadline has
+    now passed.
+  - On 2026-12-16 gesetze-im-internet.de timed out and curia returned a script-only page. As a
+    result, § 25 TDDDG, C-604/22 and the other cited statutes are `reported` too, with their
+    2026-10-01 date kept.
+  - The next run should read the texts by another route, such as the Official Journal PDF or
+    national transposition notices.
+- **What AdCP v3.3.0 to v3.3.4 and v4.0.0-beta.0 contain.**
+  - Do the 3.3 beta items recorded on 2026-11-15 (account requests, seller offers, measurement
+    provenance, live creative updates, match keys) survive into GA?
+  - Does any 3.3.x release touch out-of-home or graduate the static-OOH contract?
+  - What does 4.0 break?
+  - Opened on 2026-12-16. It replaces the v3.2.2–v3.2.11 question; v3.2.12 and v3.1.34 are also
+    unread. Next step: read the raw changelog from an offset.
+- **Whether AdCP's 3.0.x line is still maintained, and whether v3.1.3's withdrawal is still
+  documented.** On 2026-12-16 the run reached neither the v3.0.28 entry nor any v3.1.3 note, so
+  both claims are `reported`. Newly open.
 - **Whether OpenProposal's comment period has closed, and when its first revision appears.** Only
-  PPC Land reports the extension to 10 November. On 2026-11-15, five days after that date, the
+  PPC Land reports the extension to 10 November. On 2026-12-16, five weeks after that date, the
   repository still showed the 22 October close and v3.0-draft-1, with no revision.
+- **The OpenOOH taxonomy's current version.** OAAA's release states none. The repository README
+  says v1.1, while the file tree has v1.2 specifications. Opened on 2026-12-16; it replaces the
+  v1.2.1 specifics question below.
+- **Why AAMP's standards page no longer names an Agentic Ad Object or an Agentic Deals API**, while
+  the framing article still lists Agentic Ad Objects. Newly open on 2026-12-16.
+- **Whether the NBCUniversal release returns.** It returned 503 on 2026-12-16. The 6 January date
+  and the playoff detail rest on it alone. Newly open.
+
+Closed on 2026-12-16: **the Geopath pilot source** (GlobeNewswire is reachable again and confirms
+the pilot; the row is `announced`, and the "Advance Measurement System" name is dropped as
+unsourced) and **the registry's "uncategorized" agent type** (no longer present; 35 agents, all
+typed). Sharpened: **the DOOH Measurement Guide's date** (the page shows 8 July 2025 behind a
+registration wall; the definitions are unconfirmed, and the claim is `reported`).
 - **Where AdCP's DOOH proof-of-play macros went.** Seen on 2026-10-01, absent on 2026-11-01;
   `ooh.html` now carries the claim as `reported`. There is still no trace in the 3.3 sections
   read on 2026-11-09.
@@ -278,8 +324,8 @@ has stopped** (about eleven weeks without a tag while the 3.0 spec work continue
 - **Whether the AdCP documentation site tracks the release tags.** Its 3.1 what's-new page linked
   the spec one release behind on 2026-09-15. That was not re-checked this cycle, and the site no
   longer carries the remark. Carried forward.
-- **What the agent registry's "uncategorized" agent type means.** Still one such agent among 34
-  on 2026-10-01. Carried forward.
+- **What the agent registry's "uncategorized" agent type means.** There was still one such agent
+  among 34 on 2026-10-01. Closed on 2026-12-16, when no uncategorized agent remained among the 35.
 - **Whether AAMP's component work has stopped or merely paused.** It is now about thirteen weeks
   (2026-11-15; twelve on 2026-11-09, eleven on 2026-11-01) with no tag on seller-agent, buyer-agent or iab-agentic-primitives, while the AAMP
   3.0 spec effort continues with an extended comment window. That reads as a shift of effort to
