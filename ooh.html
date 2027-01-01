@@ -37,15 +37,12 @@
     parts of the agentic buying protocols reach the medium, what has actually been piloted and
     where, and why a medium that addresses places rather than people fits the protocols'
     primitives badly.</p>
-    <p class="page-meta">Updated <time datetime="2026-11-15">15 November 2026</time> · the AdCP
-    out-of-home schema was re-checked on that date; the VIOOH Seller Agent row and the
-    regional-absence rows on <time datetime="2026-11-09">9 November 2026</time>, against their cited
-    secondary sources; the AAMP, taxonomy and other
-    proof-of-concept claims on <time datetime="2026-11-01">1 November 2026</time>; the
-    measurement-pilot, VIOOH rollout and AdQuick claims, whose sources could not be reached, and the
-    remaining standards claims keep earlier dates; each claim carries its own verification date in
-    its source line. This run touched no SDAW norm-level claim; the local norm folder was not
-    reachable from it</p>
+    <p class="page-meta">Updated <time datetime="2027-01-01">1 January 2027</time> · the AdCP and
+    AAMP out-of-home claims, the standards and measurement rows, and most proof-of-concept claims
+    were re-checked on that date; the taxonomy, measurement-pilot, VIOOH and AdQuick claims, whose
+    sources could not be reached, keep earlier dates; each claim carries its own verification date
+    in its source line. This run touched no SDAW norm-level claim; the local norm folder was not
+    reachable from it, so the SDAW claims rest on the repository's extracts</p>
     <p class="source">Claims are badged by evidence strength; unbadged statements are verified against their cited source.</p>
     <ul class="badge-legend">
       <li><span class="badge shipped">shipped</span> released or in production</li>
@@ -64,13 +61,14 @@
     venue vocabulary for years. None of that is agentic; all of it predates the agentic protocols,
     and a demand-side platform has been able to bid on a physical screen and estimate an audience
     per play for some time.</p>
-    <p class="source">Sources: <a href="https://raw.githubusercontent.com/InteractiveAdvertisingBureau/openrtb2.x/main/2.6.md" rel="noopener">OpenRTB 2.6 specification</a>; <a href="https://github.com/InteractiveAdvertisingBureau/AdCOM/blob/master/AdCOM%20v1.0%20FINAL.md" rel="noopener">AdCOM 1.0</a>; <a href="https://oaaa.org/news/digital-out-of-home-integration-into-opendirect/" rel="noopener">OAAA on OpenDirect</a> · last verified 2026-09-04</p>
+    <p class="source">Sources: <a href="https://raw.githubusercontent.com/InteractiveAdvertisingBureau/openrtb2.x/main/2.6.md" rel="noopener">OpenRTB 2.6 specification</a>; <a href="https://github.com/InteractiveAdvertisingBureau/AdCOM/blob/master/AdCOM%20v1.0%20FINAL.md" rel="noopener">AdCOM 1.0</a>; <a href="https://oaaa.org/news/digital-out-of-home-integration-into-opendirect/" rel="noopener">OAAA on OpenDirect</a> · last verified 2027-01-01</p>
     <p>The <strong>agentic layer</strong> on top is thin and new. AdCP's (Ad Context Protocol)
-    structured out-of-home schema work reached a stable release only on October 1, 2026, in v3.2.1
-    (the 3.2 line has since moved to v3.2.11), and its static out-of-home contract is marked
-    experimental in 3.2; AAMP (Agentic Advertising
-    Management Protocols) carries out-of-home only as an enumeration value, with no dedicated
-    transaction path. The consequence for a buyer is specific: the channel's programmatic plumbing
+    structured out-of-home schema work reached a stable release only on October 1, 2026, in v3.2.1,
+    and its static out-of-home contract is marked experimental in 3.2; AdCP 3.3, stable since
+    December 2026, is reported to add more. AAMP (Agentic Advertising Management Protocols) carried
+    out-of-home only as an enumeration value, with no dedicated transaction path, until its
+    OpenProposal 1.0 format of December 16, 2026 made an out-of-home profile its one normative
+    channel profile. The consequence for a buyer is specific: the channel's programmatic plumbing
     is years older than its agentic vocabulary.</p>
 
     <figure>
@@ -155,13 +153,11 @@
     <span class="badge reported">reported</span> That schema description rests on search-indexed
     extracts of the documentation and on secondary technical synthesis, and was not re-confirmed
     against the schema itself.</p>
-    <p class="source">Sources: <a href="https://docs.adcontextprotocol.org/docs/creative/channels/dooh" rel="noopener">AdCP DOOH creative channel documentation</a>; <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP — what's new in v3</a>; <a href="https://nofluffadvisory.com/standards/dooh-place-based-media/" rel="noopener">No Fluff Advisory, DOOH and place-based media standards</a> · the channel page and the twenty-channel count last verified 2026-11-01; the No Fluff Advisory synthesis 2026-10-01</p>
+    <p class="source">Sources: <a href="https://docs.adcontextprotocol.org/docs/creative/channels/dooh" rel="noopener">AdCP DOOH creative channel documentation</a>; <a href="https://docs.adcontextprotocol.org/docs/reference/whats-new-in-v3" rel="noopener">AdCP — what's new in v3</a>; <a href="https://nofluffadvisory.com/standards/dooh-place-based-media/" rel="noopener">No Fluff Advisory, DOOH and place-based media standards</a> · the channel page and the twenty-channel count last verified 2027-01-01, when the channel page linked the 3.3.7 documentation and a <code>sales-dooh</code> storyboard covering visual screens only, with the impression basis marked experimental; the No Fluff Advisory synthesis 2026-10-01</p>
     <p>The richer, structured out-of-home work shipped in the 3.2 line, which reached a stable
     release as <code>v3.2.1</code> on October 1, 2026, after release candidates through
-    <code>v3.2.0-rc.7</code>, and has since taken stable tags through <code>v3.2.11</code> of
-    November 13; whether those later tags change the out-of-home items was not read. The 3.3
-    pre-release changelog, read from beta.5 back to partway through beta.1, contains no
-    out-of-home item; beta.6 of November 13 was not read. There is no <code>v3.2.0</code>: the changelog records 3.2.0 as a
+    <code>v3.2.0-rc.7</code>, and has since taken stable tags through <code>v3.2.14</code> of
+    December 20; whether those later tags change the out-of-home items was not read. There is no <code>v3.2.0</code>: the changelog records 3.2.0 as a
     permanently withdrawn version number, accidentally cut on June 30, 2026 and never released. The
     3.2.1 changelog lists DOOH placement attributes for slot duration, loop duration, screen
     resolution, and motion; an out-of-home metrics block for static and classic inventory covering
@@ -170,27 +166,43 @@
     OpenOOH venue identifiers. The static out-of-home channel contract is marked experimental in
     3.2. The same line carries connected-television experience profiles and audio delivery, so
     out-of-home arrives as one of several channel extensions rather than as a standalone module.</p>
-    <p class="source">Sources: <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a>, <code>3.2.1</code> entry; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP releases</a> · the release tags, the DOOH placement attributes, the sales specialism, the metrics block, the duration-weighted share of voice and the experimental marking last verified 2026-11-15; the OpenOOH identifiers 2026-11-09</p>
+    <p class="source">Sources: <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a>, <code>3.2.1</code> entry; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP releases</a> · last verified 2027-01-01</p>
+    <p>AdCP 3.3 is now the stable line, at <code>v3.3.7</code> of December 20, 2026. Its betas,
+    read from beta.5 back to partway through beta.1, contained no out-of-home item.
+    <span class="badge reported">reported</span> Trade coverage of the 3.3 release, dated December 3,
+    2026, reports out-of-home items the betas read did not show: structured screen locations and
+    venue counts on digital out-of-home network products; "screen plays", one showing of an ad on a
+    digital screen, as a reportable delivery term; and an experimental impression-basis field with
+    four tiers (<code>currency_measured</code>, <code>seller_modeled</code>,
+    <code>sensor_measured</code> and <code>hybrid</code>), with impressions to be compared only
+    within a tier. The changelog was not read for these items, and whether 3.3 changes the static
+    out-of-home contract's experimental status was not checked.</p>
+    <p class="source">Sources: <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP releases</a> · last verified 2027-01-01; <a href="https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/" rel="noopener">PPC Land</a> (5 December 2026), corroborated by <a href="https://www.thekeyword.co/news/adcp-3-3-ai-agents-tv-print" rel="noopener">The Keyword</a></p>
     <p>One entry in that release is worth quoting for what it concedes. The static-out-of-home
     contract states that static units have no play events, that delivery is a period-level modeled
     audience estimate, and that settlement rests on proof of posting per the conventions of the
     OAAA (Out of Home Advertising Association of America). A protocol built for counted impressions
     is, in that sentence, writing down the fact that a poster cannot be counted.</p>
-    <p class="source">Source: <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a>, <code>3.2.1</code> entry · last verified 2026-11-09</p>
+    <p class="source">Source: <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a>, <code>3.2.1</code> entry · last verified 2027-01-01</p>
 
     <h3>AAMP</h3>
-    <p><span class="badge reported">reported</span> IAB Tech Lab's AAMP standards page was recorded
-    on September 4, 2026 as describing the initiative as applying globally to digital advertising,
-    with out-of-home — alongside linear television and radio — named as a planned future extension
-    rather than as current scope. That wording was not visible on the page as fetched on October 1
-    or November 1, 2026, so it is unconfirmed; on November 1 the page said AAMP aims to cover all
-    forms and shapes of advertising, listed Linear GRPs as a current AAMP 2.0 capability, and did
-    not name out-of-home or radio. An independent comparison analysis, re-checked on October 1, reaches
-    a consistent conclusion from the code: DOOH appears in AAMP's OpenDirect-based agent software
-    development kits only as media-type enumeration values and demonstration catalog entries, with
-    no dedicated transaction path, in explicit contrast to the dedicated path linear television
-    receives.</p>
-    <p class="source">Sources: <a href="https://iabtechlab.com/standards/aamp-agentic-advertising-management-protocols/" rel="noopener">IAB Tech Lab — AAMP</a>; <a href="https://nofluffadvisory.com/writing/adcp-vs-aamp/" rel="noopener">No Fluff Advisory, "AdCP vs AAMP"</a> · the IAB Tech Lab page last verified 2026-11-01, No Fluff Advisory 2026-10-01</p>
+    <p>AAMP's first out-of-home artifact is OpenProposal 1.0, released on December 16, 2026. Its
+    repository marks the core fields and the out-of-home channel profile as normative and every
+    other channel profile as provisional, so out-of-home is the one channel whose profile is final.
+    IAB Tech Lab's AAMP standards page, as read on January 1, 2027, now says OpenProposal v1.0 goes
+    beyond digital to support agentic transactions in OOH, linear TV and print; it still says AAMP
+    aims to cover all forms and shapes of advertising and does not name radio.
+    <span class="badge reported">reported</span> PPC Land reports that the out-of-home profile
+    identifies inventory by frame or venue IDs, references the OpenOOH 1.2 venue taxonomy, and names
+    Geopath, Route and MOVE as audience currencies, with static out-of-home sizes slated for a later
+    registry version; the report does not use the term DOOH, and none of the named currencies is
+    German. This supersedes the reading this page gave until January 2027 — recorded in September
+    2026 as out-of-home named only as a planned future extension, and in November 2026 as not named
+    at all. Below OpenProposal, an independent comparison analysis, re-checked on October 1, 2026,
+    finds DOOH in AAMP's OpenDirect-based agent software development kits only as media-type
+    enumeration values and demonstration catalog entries, with no dedicated transaction path, in
+    explicit contrast to the dedicated path linear television receives.</p>
+    <p class="source">Sources: <a href="https://github.com/IABTechLab/OpenProposal" rel="noopener">IAB Tech Lab OpenProposal repository</a>; <a href="https://iabtechlab.com/standards/aamp-agentic-advertising-management-protocols/" rel="noopener">IAB Tech Lab — AAMP</a> · last verified 2027-01-01; <a href="https://ppc.land/iab-tech-labs-openproposal-1-0-gives-ai-ad-agents-43-fields-to-agree-on/" rel="noopener">PPC Land</a> (20 December 2026); <a href="https://nofluffadvisory.com/writing/adcp-vs-aamp/" rel="noopener">No Fluff Advisory, "AdCP vs AAMP"</a> · 2026-10-01</p>
     <p>The component repositories bear that out. IAB Tech Lab's Agentic Deals API carries a
     <code>dooh</code> value in its inventory-type enumeration, alongside site, app, audio, endemic,
     and other — a classification with no venue, screen, or loop schema underneath it. The
@@ -253,25 +265,25 @@
           <tr role="row">
             <th role="rowheader" scope="row">DOOH Measurement Guide</th>
             <td role="cell" data-label="What it provides">Impression definitions from opportunity to see through likelihood to see; valid impressions as spots times a disclosed multiplier</td>
-            <td role="cell" data-label="Governance and date">IAB with the MRC; publication date not independently confirmed</td>
-            <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
+            <td role="cell" data-label="Governance and date">IAB with the MRC; the page, login-gated on 1 Jan 2027, shows 8 Jul 2025, and its definitions could not be re-read</td>
+            <td role="cell" data-label="Status"><span class="badge reported">reported</span></td>
           </tr>
           <tr role="row">
             <th role="rowheader" scope="row">Advance Measurement System</th>
             <td role="cell" data-label="What it provides">A next-generation United States audience currency intended to succeed the current Geopath system</td>
-            <td role="cell" data-label="Governance and date">Geopath and OAAA, with Ipsos selected 31 Mar 2026; pilot in H2 2026, transition from 2027, adoption targeted 2028. The sole source returned HTTP 403 on 1, 9 and 15 Nov 2026</td>
+            <td role="cell" data-label="Governance and date">Geopath and OAAA, with Ipsos selected 31 Mar 2026; pilot in H2 2026, transition from 2027, adoption targeted 2028. The sole source returned HTTP 403 on 1, 9 and 15 Nov 2026 and 1 Jan 2027</td>
             <td role="cell" data-label="Status"><span class="badge reported">reported</span></td>
           </tr>
           <tr role="row">
             <th role="rowheader" scope="row">Route</th>
-            <td role="cell" data-label="What it provides">The United Kingdom's joint industry currency: impressions, reach, cover and frequency</td>
+            <td role="cell" data-label="What it provides">The United Kingdom's joint industry currency: reach, cover, frequency, impacts and GRPs — explicitly not impressions, which an earlier version of this page listed</td>
             <td role="cell" data-label="Governance and date">Outdoor Media Centre and Ipsos; long-standing, unrelated to agentic buying</td>
             <td role="cell" data-label="Status"><span class="badge shipped">shipped</span></td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="source">Sources: <a href="https://raw.githubusercontent.com/InteractiveAdvertisingBureau/openrtb2.x/main/2.6.md" rel="noopener">OpenRTB 2.6</a> · <a href="https://oaaa.org/news/oaaa-partners-with-iab-tech-lab-to-align-dooh-with-openrtb-trade-associations-announce-collaboration-via-task-force/" rel="noopener">OAAA on the OpenRTB task force</a> · <a href="https://github.com/InteractiveAdvertisingBureau/AdCOM/blob/master/AdCOM%20v1.0%20FINAL.md" rel="noopener">AdCOM 1.0</a> · <a href="https://oaaa.org/news/digital-out-of-home-integration-into-opendirect/" rel="noopener">OAAA on OpenDirect 2.1</a> · <a href="https://www.globenewswire.com/news-release/2026/02/10/3235451/0/en/oaaa-releases-updated-openooh-taxonomy-to-advance-industry-standardization-transparency.html" rel="noopener">OAAA on OpenOOH v1.2.1</a> · <a href="https://www.iab.com/guidelines/dooh-measurement-guide/" rel="noopener">IAB DOOH Measurement Guide</a> · <a href="https://www.globenewswire.com/news-release/2026/03/31/3265565/0/en/ooh-industry-advances-effort-to-modernize-audience-measurement-and-selects-ipsos-for-pilot-program.html" rel="noopener">Geopath, OAAA and Ipsos</a> · <a href="https://www.route.org.uk/audience.php" rel="noopener">Route</a> · last verified 2026-11-01 for the OpenOOH row (against invidis; the OAAA release returned HTTP 403), 2026-10-01 for the Advance Measurement System row, whose source returned HTTP 403 on 2026-11-01, 2026-11-09 and 2026-11-15, 2026-09-04 for the others</p>
+    <p class="source">Sources: <a href="https://raw.githubusercontent.com/InteractiveAdvertisingBureau/openrtb2.x/main/2.6.md" rel="noopener">OpenRTB 2.6</a> · <a href="https://oaaa.org/news/oaaa-partners-with-iab-tech-lab-to-align-dooh-with-openrtb-trade-associations-announce-collaboration-via-task-force/" rel="noopener">OAAA on the OpenRTB task force</a> · <a href="https://github.com/InteractiveAdvertisingBureau/AdCOM/blob/master/AdCOM%20v1.0%20FINAL.md" rel="noopener">AdCOM 1.0</a> · <a href="https://oaaa.org/news/digital-out-of-home-integration-into-opendirect/" rel="noopener">OAAA on OpenDirect 2.1</a> · <a href="https://www.globenewswire.com/news-release/2026/02/10/3235451/0/en/oaaa-releases-updated-openooh-taxonomy-to-advance-industry-standardization-transparency.html" rel="noopener">OAAA on OpenOOH v1.2.1</a> · <a href="https://www.iab.com/guidelines/dooh-measurement-guide/" rel="noopener">IAB DOOH Measurement Guide</a> · <a href="https://www.globenewswire.com/news-release/2026/03/31/3265565/0/en/ooh-industry-advances-effort-to-modernize-audience-measurement-and-selects-ipsos-for-pilot-program.html" rel="noopener">Geopath, OAAA and Ipsos</a> · <a href="https://www.route.org.uk/audience.php" rel="noopener">Route</a> · last verified 2027-01-01 for the OpenRTB, OpenDirect, IAB guide and Route rows; 2026-11-01 for the OpenOOH row (against invidis; the OAAA release returned HTTP 403 then and on 2027-01-01); 2026-10-01 for the Advance Measurement System row, whose source returned HTTP 403 on every check since; 2026-09-04 for the others</p>
     <p><span class="badge reported">reported</span> The taxonomy row is badged because its own
     sources disagree and part of it can no longer be re-read. OAAA's press release carries a
     February 10, 2026 dateline and trade coverage a February 11 one, while the
@@ -345,14 +357,14 @@
           </tr>
           <tr role="row">
             <th role="rowheader" scope="row">Playout latency</th>
-            <td role="cell" data-label="What breaks">Web real-time bids resolve in roughly 100 to 200 milliseconds, yet DOOH requests are often prefetched minutes or hours before playout</td>
-            <td role="cell" data-label="Where the answer stands">No agentic-layer answer located; agent negotiation sits at planning time, outside the bid path</td>
-            <td role="cell" data-label="Status"><span class="badge reported">reported</span></td>
+            <td role="cell" data-label="What breaks">DOOH bid requests can be misread by DSPs as mobile video, which a vendor write-up links to high latency; it gives no latency figures</td>
+            <td role="cell" data-label="Where the answer stands">No agentic-layer answer located; this site reads agent negotiation as sitting at planning time, outside the bid path</td>
+            <td role="cell" data-label="Status"><span class="badge speculative">speculative</span></td>
           </tr>
           <tr role="row">
             <th role="rowheader" scope="row">Measurement fragmentation</th>
             <td role="cell" data-label="What breaks">Geopath, Route and national bodies use different methods and are not interoperable currencies</td>
-            <td role="cell" data-label="Where the answer stands">The Geopath, OAAA and Ipsos pilot targets a United States currency, though its sole source could not be re-read on 1, 9 or 15 November 2026; no cross-border initiative located</td>
+            <td role="cell" data-label="Where the answer stands">The Geopath, OAAA and Ipsos pilot targets a United States currency, though its sole source could not be re-read since October 2026; no cross-border initiative located</td>
             <td role="cell" data-label="Status"><span class="badge reported">reported</span></td>
           </tr>
           <tr role="row">
@@ -364,19 +376,21 @@
         </tbody>
       </table>
     </div>
-    <p class="source">Sources: <a href="https://raw.githubusercontent.com/InteractiveAdvertisingBureau/openrtb2.x/main/2.6.md" rel="noopener">OpenRTB 2.6</a> · <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a> · <a href="https://docs.adcontextprotocol.org/docs/creative/channels/dooh" rel="noopener">AdCP DOOH creative channel</a> · <a href="https://www.globenewswire.com/news-release/2026/02/10/3235451/0/en/oaaa-releases-updated-openooh-taxonomy-to-advance-industry-standardization-transparency.html" rel="noopener">OAAA on OpenOOH v1.2.1</a> · <a href="https://trillboards.com/blog/openrtb-2-6-dooh-bid-stream-technical-deep-dive/" rel="noopener">Trillboards on the DOOH bid stream</a> · <a href="https://www.globenewswire.com/news-release/2026/03/31/3265565/0/en/ooh-industry-advances-effort-to-modernize-audience-measurement-and-selects-ipsos-for-pilot-program.html" rel="noopener">Geopath, OAAA and Ipsos</a> · <a href="https://invidis.com/news/2026/05/ooh-broadsign-tests-agentic-ai-in-ooh-campaign-buying/" rel="noopener">invidis on the Broadsign campaign</a> · last verified 2026-11-01, except the Geopath release (2026-10-01, HTTP 403 on 2026-11-01, 2026-11-09 and 2026-11-15) and OpenRTB 2.6 (2026-09-04)</p>
+    <p class="source">Sources: <a href="https://raw.githubusercontent.com/InteractiveAdvertisingBureau/openrtb2.x/main/2.6.md" rel="noopener">OpenRTB 2.6</a> · <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a> · <a href="https://docs.adcontextprotocol.org/docs/creative/channels/dooh" rel="noopener">AdCP DOOH creative channel</a> · <a href="https://www.globenewswire.com/news-release/2026/02/10/3235451/0/en/oaaa-releases-updated-openooh-taxonomy-to-advance-industry-standardization-transparency.html" rel="noopener">OAAA on OpenOOH v1.2.1</a> · <a href="https://trillboards.com/blog/openrtb-2-6-dooh-bid-stream-technical-deep-dive/" rel="noopener">Trillboards on the DOOH bid stream</a> · <a href="https://www.globenewswire.com/news-release/2026/03/31/3265565/0/en/ooh-industry-advances-effort-to-modernize-audience-measurement-and-selects-ipsos-for-pilot-program.html" rel="noopener">Geopath, OAAA and Ipsos</a> · <a href="https://invidis.com/news/2026/05/ooh-broadsign-tests-agentic-ai-in-ooh-campaign-buying/" rel="noopener">invidis on the Broadsign campaign</a> · last verified 2027-01-01, except the OpenOOH release (2026-11-01) and the Geopath release (2026-10-01), both returning HTTP 403 since</p>
     <p>Two rows deserve emphasis because they are where the medium and the protocols meet most
     awkwardly. The identity row is the one AdCP addresses most directly: its 3.2 line adds
     experimental product-scoped identity-absence declarations and DOOH sales conformance for
     rejecting a frequency cap outright, which is a protocol conceding that a request it is designed
-    to accept cannot be honored in this medium. The latency row is the one nobody addresses: DOOH
-    bid requests are often prefetched minutes or hours before playout, against the 100 to 200
-    millisecond window a vendor technical write-up gives as standard for web real-time bidding, and
-    agent negotiation works around that constraint by sitting at planning time rather than solving
-    it. No primary statement from either protocol was located that engages with it.
-    <span class="badge reported">reported</span> An earlier version of this page gave a 100 to 300
-    millisecond figure for DOOH; that figure is not in the source.</p>
-    <p class="source">Sources: <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a>, <code>3.2.0-rc.0</code> entry; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP releases</a> for the stable <code>v3.2.1</code>; <a href="https://trillboards.com/blog/openrtb-2-6-dooh-bid-stream-technical-deep-dive/" rel="noopener">Trillboards</a> · last verified 2026-11-01</p>
+    to accept cannot be honored in this medium. The latency row is the one nobody addresses: no
+    primary statement from either protocol was located that engages with DOOH playout latency.
+    <span class="badge speculative">speculative</span> This site reads agent negotiation as working
+    around any such constraint by sitting at planning time, outside the bid path, rather than
+    solving it; that is an interpretation, not a sourced finding. Earlier versions of this page
+    said DOOH bid requests are often prefetched minutes or hours before playout, against a 100 to
+    200 millisecond web bidding window, and before that gave a 100 to 300 millisecond DOOH figure;
+    re-read on January 1, 2027, the cited vendor write-up contains none of those figures, so they
+    are withdrawn.</p>
+    <p class="source">Sources: <a href="https://raw.githubusercontent.com/adcontextprotocol/adcp/main/CHANGELOG.md" rel="noopener">AdCP CHANGELOG.md</a>, <code>3.2.0-rc.0</code> entry; <a href="https://github.com/adcontextprotocol/adcp/releases" rel="noopener">AdCP releases</a> for the stable <code>v3.2.1</code>; <a href="https://trillboards.com/blog/openrtb-2-6-dooh-bid-stream-technical-deep-dive/" rel="noopener">Trillboards</a> · last verified 2027-01-01</p>
 
     <h2>Proofs of concept and examples worldwide</h2>
     <p>Genuine agent-to-agent out-of-home buying exists and is dated, but it is thinner than the
