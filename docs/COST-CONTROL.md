@@ -2,7 +2,7 @@
 
 Per-run API spend for every agent this repository runs. **Generated file — do not edit.** `scripts/cost_report.py` rewrites it from [`cost/ledger.jsonl`](cost/ledger.jsonl) after every agent run; any hand-edit is lost on the next run.
 
-Last updated: **2027-01-01T15:15:33Z** · 213 runs recorded
+Last updated: **2027-01-01T15:17:08Z** · 214 runs recorded
 
 ## What these numbers are
 
@@ -13,17 +13,18 @@ Three limits worth knowing before you act on a number:
 1. **List price, not invoice.** Any negotiated rate makes the real bill lower. Use these to compare stages against each other, and the Anthropic Console for what was actually charged.
 2. **Per stage, not per subagent.** Cost is attributable to one agent invocation. When `apply` spawns `site-reviewer`, that subagent's tokens roll into `apply`'s total. The per-model breakdown below is the only subagent signal available — a stage on Opus showing Sonnet spend is its subagents.
 3. **Agents only.** The deterministic jobs — CI, the freshness check, the AdCP release watch, the refresh preflight — call no model and never appear here. That is the point of them.
-4. **49 of these 213 rows were reconstructed** from GitHub Actions job logs by `scripts/backfill_cost.py`, covering runs from before the capture existed. Their costs are real — the action prints its result block to the log — but the logged form is reduced: **no token counts and no per-model breakdown**, so those cells are blank and those runs are absent from the *By model* table. Actions logs are kept 90 days, so this cannot be re-run indefinitely.
+4. **49 of these 214 rows were reconstructed** from GitHub Actions job logs by `scripts/backfill_cost.py`, covering runs from before the capture existed. Their costs are real — the action prints its result block to the log — but the logged form is reduced: **no token counts and no per-model breakdown**, so those cells are blank and those runs are absent from the *By model* table. Actions logs are kept 90 days, so this cannot be re-run indefinitely.
 
 ## Current month — 2027-01
 
-**$12.7576** across 22 runs.
+**$13.4302** across 23 runs.
 
 ### By workflow
 
 | Workflow | Runs | Unmeasured | Total | Mean/run |
 | --- | --- | --- | --- | --- |
 | Research Refresh | 22 | — | $12.7576 | $0.5799 |
+| Claude PR Review | 1 | — | $0.6727 | $0.6727 |
 
 ### By stage
 
@@ -32,6 +33,7 @@ One row per agent. A refresh shard shows as `verify-0`, `verify-1`, … — they
 | Workflow | Stage | Tier | Runs | Unmeasured | Total | Mean/run |
 | --- | --- | --- | --- | --- | --- | --- |
 | Research Refresh | `apply` | opus | 1 | — | $10.1224 | $10.1224 |
+| Claude PR Review | `review` | sonnet | 1 | — | $0.6727 | $0.6727 |
 | Research Refresh | `discover` | sonnet | 1 | — | $0.3365 | $0.3365 |
 | Research Refresh | `verify-11` | sonnet | 1 | — | $0.1599 | $0.1599 |
 | Research Refresh | `verify-8` | sonnet | 1 | — | $0.1428 | $0.1428 |
@@ -61,14 +63,14 @@ From each run's per-model breakdown. Spend attributed to a model the stage was n
 | Model | Cost | Input tokens | Output tokens |
 | --- | --- | --- | --- |
 | `claude-opus-5-5` | $10.1221 | 2,436 | 171,979 |
-| `claude-sonnet-5-5` | $2.2798 | 262 | 89,163 |
-| `claude-haiku-5-5` | $0.3557 | 1,864,486 | 138,489 |
+| `claude-sonnet-5-5` | $2.9522 | 314 | 101,134 |
+| `claude-haiku-5-5` | $0.3559 | 1,866,223 | 138,519 |
 
 ## By month
 
 | Month | Runs | Unmeasured | Total | Largest workflow |
 | --- | --- | --- | --- | --- |
-| 2027-01 | 22 | — | $12.7576 | Research Refresh |
+| 2027-01 | 23 | — | $13.4302 | Research Refresh |
 | 2026-12 | 41 | — | $21.4584 | Research Refresh |
 | 2026-11 | 28 | — | $18.9842 | Research Refresh |
 | 2026-10 | 32 | — | $25.3795 | Research Refresh |
@@ -79,6 +81,7 @@ From each run's per-model breakdown. Spend attributed to a model the stage was n
 
 | When (UTC) | Workflow | Stage | Tier | Cost | Turns | Tokens |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 15:16 | Claude PR Review | `review` | sonnet | $0.6727 | 33 | 12,023 |
 | 2027-01-01 15:15 | Research Refresh | `apply` | opus | $10.1224 | 425 | 165,157 |
 | 2027-01-01 14:50 | Research Refresh | `discover` | sonnet | $0.3365 | 21 | 9,045 |
 | 2027-01-01 14:48 | Research Refresh | `verify-18` | sonnet | $0.1263 | 18 | 4,408 |
@@ -103,7 +106,6 @@ From each run's per-model breakdown. Spend attributed to a model the stage was n
 | 2027-01-01 14:37 | Research Refresh | `verify-1` | sonnet | $0.1038 | 11 | 4,002 |
 | 2026-12-16 02:32 | Claude PR Review | `review` | sonnet | $0.1108 | 11 | 2,137 |
 | 2026-12-16 02:31 | Research Refresh | `apply` | opus | $8.8396 | 442 | 161,057 |
-| 2026-12-16 02:08 | Research Refresh | `verify-18` | sonnet | $0.0857 | 14 | 3,170 |
 
 ---
 
