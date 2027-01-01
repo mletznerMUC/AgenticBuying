@@ -6,8 +6,26 @@ note here.
 
 ## Current notes
 
+- [`adcp-aamp-2027-01-01.md`](adcp-aamp-2027-01-01.md) — *AdCP and AAMP refresh*, verified
+  2027-01-01. **The latest note; read it for the current release lines and counts.**
+  - **Scope.** Twenty verify shards and a discovery pass. 116 claims were checked and 88 reached
+    their source. Of the 28 that did not, twelve are SDAW norm rows (the folder was unreachable,
+    so they keep 2026-09-09) and sixteen are web sources returning 403 or no usable content.
+  - **Release lines.** AdCP 3.3 is stable: 3.3.0 on 3 December per PPC Land, and **v3.3.7** on
+    20 December. The older lines are at v3.2.14 and v3.1.35. A **4.0 pre-release line** opened
+    with beta.0 (13 December) and beta.1 (26 December).
+  - **AAMP.** **OpenProposal 1.0** was released on 16 December 2026. Its core fields and
+    out-of-home profile are normative. The components have gone more than four months without a
+    tag, and the standards page names three pillars.
+  - **Counts.** Membership is 173+ and the registry 36 (28 sales).
+  - **Corrections.** Fifteen claims were no longer supported as worded. New `reported` badges:
+    NBCUniversal, Kochava, Pinterest, the adoption column, the OpenRTB parallel, and the TDDDG,
+    C-604/22 and statute citations.
+  - **Legal.** The PLD claim is now `shipped`: the directive was re-read and Germany's
+    Bundestag adopted the transposition on 8 October 2026. The AI Act Art. 50 date stays
+    `reported`; commentary says the Omnibus leaves it at 2 August 2026.
 - [`adcp-aamp-2026-11-15.md`](adcp-aamp-2026-11-15.md) — *AdCP and AAMP refresh*, verified
-  2026-11-15. **The latest note; read it for the current release lines and counts.**
+  2026-11-15. **Superseded on the release lines and counts by the note above.**
   - **Scope.** Four verify shards and no discovery output. Twenty claims were due and fifteen
     reached their source. Geopath, the VIOOH rollout and AdQuick returned 403 again, and EUR-Lex
     returned empty content for both legal dates.
@@ -222,28 +240,39 @@ more; the 2026-09-08 SDAW note opened seven, listed below and also published on
 `sdaw.html`; the 2026-09-15 refresh closed none and opened four; the 2026-10-01 refresh
 closed two, narrowed one and opened five; the 2026-11-01 refresh closed one, narrowed three
 and opened five; the 2026-11-09 refresh closed none, narrowed two and opened none; the
-2026-11-15 refresh closed none, sharpened one and opened none. The ones that most affect the
-site's accuracy:
+2026-11-15 refresh closed none, sharpened one and opened none. The 2027-01-01 refresh closed
+four, narrowed three and opened nine. The ones that most affect the site's accuracy:
 
-- **Whether the EU Digital Omnibus changes AI Act Art. 50's application date (2 August 2026)
-  or the Product Liability Directive's transposition deadline (9 December 2026)**, both cited
-  on `legal.html`. Opened by the 2026-10-01 legal note; tracked as `legal-ai-act-art50-date` and
-  `legal-pld-software-transposition`. Sharpened on 2026-11-15. EUR-Lex returned empty content
-  (HTTP 202) to the refresh's fetch, so neither date could be re-read, and both are now badged
-  `reported` with their 2026-10-01 date kept. The PLD deadline falls on 9 December, so the next
-  run should read the text by another route, such as the Official Journal PDF or a member-state
-  transposition notice, and check the Omnibus legislative file.
-- **What AdCP v3.2.2 to v3.2.11 and v3.3.0-beta.6 contain**, including whether any 3.2.x patch
-  touches the out-of-home schema or graduates the static-OOH contract from experimental. Widened
-  on 2026-11-15 by v3.2.10, v3.2.11 and beta.6. The 3.3 betas are partly read (beta.5 back to
-  partway through beta.1): they add experimental account requests, seller offers, measurement
-  provenance, live creative updates and match keys, and contain no out-of-home item. The 3.2.x
-  sections lie beyond the first 100k characters of the changelog and are still unread. Next step:
-  read the raw file from an offset.
-- **Whether OpenProposal's comment period has closed, and when its first revision appears.** Only
-  PPC Land reports the extension to 10 November. On 2026-11-15, five days after that date, the
-  repository still showed the 22 October close and v3.0-draft-1, with no revision.
-- **Where AdCP's DOOH proof-of-play macros went.** Seen on 2026-10-01, absent on 2026-11-01;
+- **What AdCP 3.3 and 4.0 contain.** Replaces the v3.2.2–v3.3.0-beta.6 question, narrowed on
+  2027-01-01.
+  - 3.3 is stable (v3.3.7). Its headline contents come only from PPC Land, including
+    out-of-home items: screen plays, and an experimental four-tier impression basis. They are
+    `reported` on `ooh.html` until the changelog is read.
+  - Also open: whether the static-OOH contract has left experimental status, and what the
+    v4.0.0-beta.0 and beta.1 pre-releases add.
+  - Next step: read the raw changelog from an offset.
+- **Whether OpenProposal 1.0's specifics hold against IAB Tech Lab's own material.** Newly open
+  on 2027-01-01.
+  - The release and its normative core fields and out-of-home profile are read in the repository.
+  - The 43 core fields, eight mutability markers, the SHA-256 record digest and the planned 1.1
+    come from PPC Land alone.
+- **Whether the AI Act Art. 50 date holds under the Digital Omnibus.** Narrowed on 2027-01-01.
+  - The Omnibus is in force (27 July 2026).
+  - Law-firm commentary says Art. 50 still applies from 2 August 2026, with a marking grace
+    period to 2 December 2026.
+  - Art. 113 and the amending act were not read at EUR-Lex, so the date stays `reported`.
+  - The Product Liability Directive half of this question closed: the directive was re-read, and
+    the Bundestag adopted the German transposition on 8 October 2026.
+  - Still open: the Bundesgesetzblatt text (BGBl. 2026 I Nr. 321).
+- **Whether § 25 TDDDG, C-604/22 and the other cited statutes still read as cited.** Newly open
+  on 2027-01-01.
+  - gesetze-im-internet.de timed out and curia returned no usable content.
+  - The rows are `reported` with their 2026-10-01 dates kept.
+- **Whether the NBCUniversal announcement, and the v3.1.3 withdrawal, can still be traced.**
+  Newly open on 2027-01-01. Both were unreachable or no longer visible, and both are now
+  `reported`.
+- **Where AdCP's DOOH proof-of-play macros went.** The screen plays delivery term that PPC Land
+  reports for 3.3 may be related. Seen on 2026-10-01, absent on 2026-11-01;
   `ooh.html` now carries the claim as `reported`. There is still no trace in the 3.3 sections
   read on 2026-11-09.
 - **Whether the first agent-to-agent buy was a real transaction.** MediaPost (403 on 2026-11-01)
@@ -251,6 +280,19 @@ site's accuracy:
   open as an explicit disagreement.
 - **The OpenOOH v1.2.1 specifics.** Only OAAA's release, 403 on 2026-11-01, carries the version
   and hierarchy. Newly open.
+
+Closed on 2027-01-01:
+
+- **Whether OpenProposal's comment period has closed, and when its first revision appears.**
+  1.0 was released on 16 December 2026.
+- **Whether AAMP's out-of-home intent produces an artifact.** OpenProposal 1.0 has a normative
+  out-of-home profile.
+- **Whether IAB Tech Lab's AAMP standards page still names out-of-home as future scope.** It now
+  points at OpenProposal 1.0.
+- **Whether the PLD transposition deadline moved.** It did not: the date is re-read as
+  9 December 2026, and Germany has transposed.
+
+Those entries below remain as the record of the question.
 
 Closed on 2026-11-01: **the DanAds/Sigma launch date** (25 June, per the cited article; the site
 now matches). Narrowed: **the AAO's 501(c)(6) status** (the About page now says "intended to
@@ -274,7 +316,8 @@ has stopped** (about eleven weeks without a tag while the 3.0 spec work continue
 - **Whether IAB Tech Lab's AAMP standards page still names out-of-home as future scope.** The
   wording recorded on 2026-09-04 was not visible on the 2026-10-01 fetch. `ooh.html` and the
   `sdaw.html` overview now say so. The `sdaw.html` upstream row still cites a separate IAB Tech Lab
-  "framing" post for the same point, and that post was not re-checked. Newly open.
+  "framing" post for the same point, and that post was not re-checked. **Closed on 2027-01-01:**
+  the standards page now points at OpenProposal 1.0's out-of-home profile.
 - **Whether the AdCP documentation site tracks the release tags.** Its 3.1 what's-new page linked
   the spec one release behind on 2026-09-15. That was not re-checked this cycle, and the site no
   longer carries the remark. Carried forward.
@@ -283,7 +326,11 @@ has stopped** (about eleven weeks without a tag while the 3.0 spec work continue
 - **Whether AAMP's component work has stopped or merely paused.** It is now about thirteen weeks
   (2026-11-15; twelve on 2026-11-09, eleven on 2026-11-01) with no tag on seller-agent, buyer-agent or iab-agentic-primitives, while the AAMP
   3.0 spec effort continues with an extended comment window. That reads as a shift of effort to
-  the spec, not a stop. Narrowed.
+  the spec, not a stop. Narrowed. On 2027-01-01 it was more than four months without a component
+  tag, while OpenProposal 1.0 shipped on 16 December 2026.
+- **The QID movement tolerances on `sdaw.html` (10 m / 45°).** The SDAW extracts do not carry
+  them, so the `sdaw-qid-market-wide-identity` details wait for a run that can reach the norm
+  folder. Newly open on 2027-01-01.
 - **Whether WPP's, Yahoo's and Microsoft's June 2026 launches have a primary source.** All three
   moved to `reported` on 2026-10-01 because only secondary coverage was located. A company
   release would restore them. Newly open.
@@ -313,7 +360,9 @@ and neither write-up names the Agent Pay product.
   verified them absent from the released enumerations; that absence was not independently
   re-checked. Newly open.
 - **Whether AAMP's out-of-home intent produces an artifact**, or whether its
-  OpenDirect-derived vocabulary remains its only out-of-home surface. Newly open.
+  OpenDirect-derived vocabulary remains its only out-of-home surface. **Closed on 2027-01-01:**
+  OpenProposal 1.0 (16 December 2026) marks an out-of-home channel profile normative. No SDAW
+  mapping to it has been located.
 - **Whether a national audience currency without a joint industry standard can be carried as
   a recognized measurement authority in AdCP** rather than as a seller-modeled estimate.
   Plakatseher pro Stelle is named in neither protocol. Newly open.
